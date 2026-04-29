@@ -1,39 +1,39 @@
 {
   "Nota Fiscal": [
     {
-      "NF-e Razão Social": {
+      "NF-e Razão Social: Indústria Têxtil Fibras d": {
         "Nota Fiscal": {
-          "Fornecedor": "Indústria Têxtil Fibras d",
+          "fornecedor": "Indústria Têxtil Fibras d",
           "CNPJ": "90123456000178",
-          "Data": "2024-04-20",
-          "Lista de Itens": [
+          "data": "2024-04-20",
+          "itens": [
             {
-              "Descrição": "Tecido algodão cru",
-              "Quantidade": 500,
-              "Valor": 18.9
+              "descrição": "Tecido algodão cru",
+              "quantidade": 500,
+              "valor": 18.9
             },
             {
-              "Descrição": "Linha de costura industrial",
-              "Quantidade": 50,
-              "Valor": 24.0
+              "descrição": "Linha de costura industrial",
+              "quantidade": 50,
+              "valor": 24.0
             },
             {
-              "Descrição": "Zíper nylon 20cm",
-              "Quantidade": 20,
-              "Valor": 85.0
+              "descrição": "Zíper nylon 20cm",
+              "quantidade": 20,
+              "valor": 85.0
             },
             {
-              "Descrição": "Botão plástico 4 furos",
-              "Quantidade": 10,
-              "Valor": 120.0
+              "descrição": "Botão plástico 4 furos",
+              "quantidade": 10,
+              "valor": 120.0
             },
             {
-              "Descrição": "Entretela termocolante",
-              "Quantidade": 200,
-              "Valor": 8.5
+              "descrição": "Entretela termocolante",
+              "quantidade": 200,
+              "valor": 8.5
             }
           ],
-          "Valor Total": 15150.0
+          "valor total": 15150.0
         }
       }
     },
@@ -72,16 +72,83 @@
       }
     },
     {
-      "fornecedor": "Fornecedor: Limpeza Industrial HigienMax Eireli",
-      "cnpj": null,
-      "data": "10/09/2024",
-      "valor_total": "R$ 1.147,50"
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Limpeza Industrial HigienMax Eireli",
+          "CNPJ": "44.555.666/000177",
+          "Data": "10/09/2024",
+          "Itens": [
+            {
+              "Descrição": "Detergente industrial 5L",
+              "Quantidade": null,
+              "Valor": 987.0
+            },
+            {
+              "Descrição": "Desinfetante concentrado 5L",
+              "Quantidade": null,
+              "Valor": 45.9
+            },
+            {
+              "Descrição": "Papel higiênico rolão 300m fardo c/8",
+              "Quantidade": null,
+              "Valor": 68.0
+            },
+            {
+              "Descrição": "Saco de lixo 100L pct c/100",
+              "Quantidade": null,
+              "Valor": 55.0
+            },
+            {
+              "Descrição": "Luva de borracha par",
+              "Quantidade": null,
+              "Valor": 12.9
+            },
+            {
+              "Descrição": "Rodo alumínio 60cm",
+              "Quantidade": null,
+              "Valor": 35.0
+            }
+          ],
+          "Valor Total": 5157.5
+        }
+      }
     },
     {
-      "fornecedor": null,
-      "cnpj": "88.999.000/0001-11",
-      "data": "25/11/2024",
-      "valor_total": "R$ 65,00"
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Padaria e Confeitaria Doce Sabor ME",
+          "CNPJ": "88.999.000/0001-11",
+          "Data": "25/11/2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Pão francês",
+              "Quantidade": "kg",
+              "Valor": null
+            },
+            {
+              "Descrição": "Bolo de chocolate inteiro",
+              "Quantidade": "1",
+              "Valor": "65,00"
+            },
+            {
+              "Descrição": "Salgado frito",
+              "Quantidade": "cento",
+              "Valor": null
+            },
+            {
+              "Descrição": "Café especial",
+              "Quantidade": "kg",
+              "Valor": null
+            },
+            {
+              "Descrição": "Torta salgada grande",
+              "Quantidade": "1",
+              "Valor": null
+            }
+          ],
+          "Valor Total": "R$2.574,20"
+        }
+      }
     },
     {
       "DOCUMENTO FISCAL": {
@@ -148,10 +215,73 @@
       }
     },
     {
-      "fornecedor": "Fornecedor: Móveis Escritório Conforto ME",
-      "cnpj": "66.777.888/0001-99",
-      "data": null,
-      "valor_total": "R$ 6450,00"
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Móveis Escritório Conforto ME",
+          "CNPJ": "66.777.888/0001-99",
+          "Data": "28.10.2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Cadeira presidente ergonômica",
+              "Quantidade": null,
+              "Valor": "R$ 6450,00"
+            },
+            {
+              "Descrição": "Mesa escritório 1,50m c/ gavetas",
+              "Quantidade": 1,
+              "Valor": "R$ 4.250,00"
+            },
+            {
+              "Descrição": "Armário alto 2 portas",
+              "Quantidade": 1,
+              "Valor": "BRL 2.160,00"
+            },
+            {
+              "Descrição": "Gaveteiro volante 3 gavetas",
+              "Quantidade": 1,
+              "Valor": "R$ 1.900,00"
+            }
+          ],
+          "Valor Total": "BRL 14.760,00"
+        }
+      }
+    },
+    {
+      "NF-e Razão Social": {
+        "Nota Fiscal": {
+          "Fornecedor": "Indústria Têxtil Fibras d",
+          "CNPJ": "90123456000178",
+          "Data": "2024-04-20",
+          "Lista de Itens": [
+            {
+              "Descrição": "Tecido algodão cru",
+              "Quantidade": 500,
+              "Valor": 18.9
+            },
+            {
+              "Descrição": "Linha de costura industrial",
+              "Quantidade": 50,
+              "Valor": 24.0
+            },
+            {
+              "Descrição": "Zíper nylon 20cm",
+              "Quantidade": 20,
+              "Valor": 85.0
+            },
+            {
+              "Descrição": "Botão plástico 4 furos",
+              "Quantidade": 10,
+              "Valor": 120.0
+            },
+            {
+              "Descrição": "Entretela termocolante",
+              "Quantidade": 200,
+              "Valor": 8.5
+            }
+          ],
+          "Valor Total": 15150.0
+        }
+      }
     },
     {
       "DOCUMENTO FISCAL": {
@@ -159,7 +289,7 @@
           "Fornecedor": "MedSupply Equipamentos Médicos Eireli",
           "CNPJ": "56789012000134",
           "Data": "18/11/23",
-          "Itens": [
+          "Lista de Itens": [
             {
               "Descrição": "Luva de procedimento látex cx c/100",
               "Quantidade": 1,
@@ -183,15 +313,47 @@
             {
               "Descrição": "Estetoscópio Littmann Classic Ill",
               "Quantidade": 1,
-              "Valor": 159.9
+              "Valor": null
             },
             {
               "Descrição": "Termômetro digital infravermelho",
               "Quantidade": 1,
-              "Valor": 799.5
+              "Valor": 159.9
             }
           ],
           "Valor Total": 8038.5
+        }
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
+          "CNPJ": "22.333.444/000155",
+          "Data": "15/07/2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Consultoria financeira mensal",
+              "Quantidade": 3,
+              "Valor": 4500.0
+            },
+            {
+              "Descrição": "Análise de viabilidade econômica",
+              "Quantidade": 1,
+              "Valor": 8000.0
+            },
+            {
+              "Descrição": "Treinamento equipe comercial",
+              "Quantidade": 2,
+              "Valor": 2500.0
+            },
+            {
+              "Descrição": "Elaboração plano de negócios",
+              "Quantidade": 1,
+              "Valor": 6500.0
+            }
+          ],
+          "Valor Total": 35000.0
         },
         "Contrato de Prestação de Serviços": null,
         "Relatório de Manutenção": null
@@ -211,22 +373,22 @@
           {
             "Descrição": "Seringa descartável 10ml cx c/100",
             "Quantidade": 30,
-            "Valor": "BRL 65,00"
+            "Valor": "R$65,00"
           },
           {
             "Descrição": "Álcool gel 70% 5 litros",
             "Quantidade": 20,
-            "Valor": "R$ 49,90"
+            "Valor": "R$49,90"
           },
           {
             "Descrição": "Máscara cirúrgica tripla cx c/50",
             "Quantidade": 40,
-            "Valor": "R$ 18,90"
+            "Valor": "R$18,90"
           },
           {
             "Descrição": "Estetoscópio Littmann Classic Ill",
             "Quantidade": 1,
-            "Valor": "BRL 689,00"
+            "Valor": "R$689,00"
           },
           {
             "Descrição": "Termômetro digital infravermelho",
@@ -234,7 +396,464 @@
             "Valor": "R$159,90"
           }
         ],
-        "Valor Total": "R$ 8038,50"
+        "Valor Total": "R$8038,50"
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Tech Solutions Ltda",
+          "CNPJ": "12.345.678/0001-90",
+          "Data": "15/03/23",
+          "Lista de Itens": [
+            {
+              "Descrição": "Notebook Dell Inspiron 15",
+              "Quantidade": 5,
+              "Valor": 3899.99
+            },
+            {
+              "Descrição": "Mouse sem fio Logitech M280",
+              "Quantidade": 10,
+              "Valor": 89.9
+            },
+            {
+              "Descrição": "Teclado mecânico Redragon Kumara",
+              "Quantidade": 8,
+              "Valor": 249.0
+            },
+            {
+              "Descrição": "Monitor LG 24 polegadas Full HD",
+              "Quantidade": 5,
+              "Valor": 899.0
+            },
+            {
+              "Descrição": "Cabo HDMI 2.0 1,8m",
+              "Quantidade": 15,
+              "Valor": 29.9
+            }
+          ],
+          "Valor Total": 25791.45
+        }
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Limpeza Industrial HigienMax Eireli",
+          "CNPJ": "44.555.666/000177",
+          "Data": "10/09/2024",
+          "Itens": [
+            {
+              "Descrição": "Detergente industrial 5L",
+              "Quantidade": null,
+              "Valor": 987.0
+            },
+            {
+              "Descrição": "Desinfetante concentrado 5L",
+              "Quantidade": null,
+              "Valor": 45.9
+            },
+            {
+              "Descrição": "Papel higiênico rolão 300m fardo c/8",
+              "Quantidade": null,
+              "Valor": 68.0
+            },
+            {
+              "Descrição": "Saco de lixo 100L pct c/100",
+              "Quantidade": null,
+              "Valor": 55.0
+            },
+            {
+              "Descrição": "Luva de borracha par",
+              "Quantidade": null,
+              "Valor": 12.9
+            },
+            {
+              "Descrição": "Rodo alumínio 60cm",
+              "Quantidade": null,
+              "Valor": 35.0
+            }
+          ],
+          "Valor Total": 5157.5
+        }
+      }
+    },
+    {
+      "NF-e": {
+        "Fornecedor": "Auto Peças Velocidade",
+        "CNPJ": "67.890.123/000145",
+        "Data": "25.01.2024",
+        "Lista de Itens": [
+          {
+            "Descrição": "Óleo motor 5W30 sintético 1L",
+            "Quantidade": 24,
+            "Valor": 45.9
+          },
+          {
+            "Descrição": "Filtro de óleo",
+            "Quantidade": 12,
+            "Valor": 35.0
+          },
+          {
+            "Descrição": "Pastilha de freio dianteira jogo",
+            "Quantidade": 8,
+            "Valor": 189.9
+          },
+          {
+            "Descrição": "Amortecedor dianteiro par",
+            "Quantidade": 4,
+            "Valor": 420.0
+          }
+        ],
+        "Valor Total": 4658.0
+      }
+    },
+    {
+      "NF-e Razão Social": {
+        "Nota Fiscal": {
+          "Fornecedor": "Indústria Têxtil Fibras d",
+          "CNPJ": "90123456000178",
+          "Data": "2024-04-20",
+          "Lista de Itens": [
+            {
+              "Descrição": "Tecido algodão cru",
+              "Quantidade": 500,
+              "Valor": 18.9
+            },
+            {
+              "Descrição": "Linha de costura industrial",
+              "Quantidade": 50,
+              "Valor": 24.0
+            },
+            {
+              "Descrição": "Zíper nylon 20cm",
+              "Quantidade": 20,
+              "Valor": 85.0
+            },
+            {
+              "Descrição": "Botão plástico 4 furos",
+              "Quantidade": 10,
+              "Valor": 120.0
+            },
+            {
+              "Descrição": "Entretela termocolante",
+              "Quantidade": 200,
+              "Valor": 8.5
+            }
+          ],
+          "Valor Total": 15150.0
+        }
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Padaria e Confeitaria Doce Sabor ME",
+          "CNPJ": "88.999.000/0001-11",
+          "Data": "25/11/2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Pão francês",
+              "Quantidade": "kg",
+              "Valor": null
+            },
+            {
+              "Descrição": "Bolo de chocolate inteiro",
+              "Quantidade": null,
+              "Valor": "R$ 650,00"
+            },
+            {
+              "Descrição": "Salgado frito",
+              "Quantidade": "cento",
+              "Valor": null
+            },
+            {
+              "Descrição": "Café especial",
+              "Quantidade": "kg",
+              "Valor": null
+            },
+            {
+              "Descrição": "Torta salgada grande",
+              "Quantidade": null,
+              "Valor": null
+            }
+          ],
+          "Valor Total": "R$ 2.574,20"
+        }
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
+          "CNPJ": "78901234000156",
+          "Data": "14.02.2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
+              "Quantidade": 1,
+              "Valor": "R$ 8500,00"
+            },
+            {
+              "Descrição": "Bebidas variadas pacote evento",
+              "Quantidade": 1,
+              "Valor": "BRL 1.200,00"
+            },
+            {
+              "Descrição": "Decoração temática",
+              "Quantidade": 1,
+              "Valor": "BRL 950,00"
+            },
+            {
+              "Descrição": "Garçom adicional diária",
+              "Quantidade": 1,
+              "Valor": "R$ 280,00"
+            }
+          ],
+          "Valor Total": "R$ 11.490,00"
+        }
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Transportadora Carga Segura S.A.",
+          "CNPJ": "77888999000100",
+          "Data": "12/11/24",
+          "Lista de Itens": [
+            {
+              "Descrição": "Frete rodoviário SP-RJ carga fechad",
+              "Quantidade": 2,
+              "Valor": 3200.0
+            },
+            {
+              "Descrição": "Frete rodoviário SP-BH carga fracio",
+              "Quantidade": 5,
+              "Valor": 890.0
+            },
+            {
+              "Descrição": "Seguro transporte",
+              "Quantidade": 7,
+              "Valor": 180.0
+            },
+            {
+              "Descrição": "Taxa de coleta",
+              "Quantidade": 7,
+              "Valor": 150.0
+            }
+          ],
+          "Valor Total": 13160.0
+        }
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Móveis Escritório Conforto ME",
+          "CNPJ": "66.777.888/0001-99",
+          "Data": "28.10.2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Cadeira presidente ergonômica",
+              "Quantidade": null,
+              "Valor": "R$ 6450,00"
+            },
+            {
+              "Descrição": "Mesa escritório 1,50m c/ gavetas",
+              "Quantidade": 1,
+              "Valor": "R$ 4.250,00"
+            },
+            {
+              "Descrição": "Armário alto 2 portas",
+              "Quantidade": 1,
+              "Valor": "BRL 2.160,00"
+            },
+            {
+              "Descrição": "Gaveteiro volante 3 gavetas",
+              "Quantidade": 1,
+              "Valor": "R$ 1.900,00"
+            }
+          ],
+          "Valor Total": "BRL 14.760,00"
+        },
+        "Contrato de Prestação de Serviços": null,
+        "Relatório de Manutenção": null
+      }
+    },
+    {
+      "NF-e": {
+        "Nota Fiscal": {
+          "Fornecedor": "Auto Peças Velocidade",
+          "CNPJ": "67890123000145",
+          "Data": "25/01/24",
+          "Lista de Itens": [
+            {
+              "Descrição": "Óleo motor 5W30 sintético 1L",
+              "Quantidade": 24,
+              "Valor": "R$ 45,90"
+            },
+            {
+              "Descrição": "Filtro de óleo",
+              "Quantidade": 12,
+              "Valor": "R$ 35,00"
+            },
+            {
+              "Descrição": "Pastilha de freio dianteira jogo",
+              "Quantidade": 8,
+              "Valor": "R$ 189,90"
+            },
+            {
+              "Descrição": "Amortecedor dianteiro par",
+              "Quantidade": 4,
+              "Valor": "R$ 420,00"
+            }
+          ],
+          "Valor Total": "R$ 4.658,00"
+        }
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
+          "CNPJ": "78.901.234/000156",
+          "Data": "14/02/2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Bebidas variadas pacote evento",
+              "Quantidade": null,
+              "Valor": "R$ 1.200,00"
+            },
+            {
+              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
+              "Quantidade": null,
+              "Valor": "R$ 8.500,00"
+            },
+            {
+              "Descrição": "Decoração temática",
+              "Quantidade": null,
+              "Valor": "R$ 950,00"
+            },
+            {
+              "Descrição": "Garçom adicional diária",
+              "Quantidade": null,
+              "Valor": "R$ 840,00"
+            }
+          ],
+          "Valor Total": "R$ 11.490,00"
+        }
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "MedSupply Equipamentos Médicos Eireli",
+          "CNPJ": "56789012000134",
+          "Data": "18/11/23",
+          "Itens": [
+            {
+              "Descrição": "Luva de procedimento látex cx c/100",
+              "Quantidade": null,
+              "Valor": "R$ 42,90"
+            },
+            {
+              "Descrição": "Seringa descartável 10ml cx c/100",
+              "Quantidade": null,
+              "Valor": "R$ 1.950,00"
+            },
+            {
+              "Descrição": "Álcool gel 70% 5 litros",
+              "Quantidade": null,
+              "Valor": "R$ 49,90"
+            },
+            {
+              "Descrição": "Máscara cirúrgica tripla cx c/50",
+              "Quantidade": null,
+              "Valor": "R$ 18,90"
+            },
+            {
+              "Descrição": "Estetoscópio Littmann Classic Ill",
+              "Quantidade": null,
+              "Valor": null
+            },
+            {
+              "Descrição": "Termômetro digital infravermelho",
+              "Quantidade": null,
+              "Valor": "R$ 159,90"
+            }
+          ],
+          "Valor Total": "R$ 8.038,50"
+        }
+      }
+    },
+    {
+      "NF-e": {
+        "Fornecedor": "Móveis Escritório Confort",
+        "CNPJ": "66.777.888/000199",
+        "Data": "28 de outubro de 2024",
+        "Lista de Itens": [
+          {
+            "Descrição": "Cadeira presidente ergonômica",
+            "Quantidade": 5,
+            "Valor": "R$ 6.450,00"
+          },
+          {
+            "Descrição": "Mesa escritório 1,50m c/ gavetas",
+            "Quantidade": 5,
+            "Valor": "R$ 4.250,00"
+          },
+          {
+            "Descrição": "Armário alto 2 portas",
+            "Quantidade": 3,
+            "Valor": "R$ 2.160,00"
+          },
+          {
+            "Descrição": "Gaveteiro volante 3 gavetas",
+            "Quantidade": 5,
+            "Valor": "R$ 1.900,00"
+          }
+        ],
+        "Valor Total": "R$ 14.760,00"
+      }
+    },
+    {
+      "NF-e": {
+        "Fornecedor": "MedSupply Equipamentos Mé",
+        "CNPJ": "56.789.012/000134",
+        "Data": "18/11/23",
+        "Lista de Itens": [
+          {
+            "Descrição": "Luva de procedimento látex cx c/100",
+            "Quantidade": 50,
+            "Valor": "R$42,90"
+          },
+          {
+            "Descrição": "Seringa descartável 10ml cx c/100",
+            "Quantidade": 30,
+            "Valor": "R$65,00"
+          },
+          {
+            "Descrição": "Álcool gel 70% 5 litros",
+            "Quantidade": 20,
+            "Valor": "R$49,90"
+          },
+          {
+            "Descrição": "Máscara cirúrgica tripla cx c/50",
+            "Quantidade": 40,
+            "Valor": "R$18,90"
+          },
+          {
+            "Descrição": "Estetoscópio Littmann Classic Ill",
+            "Quantidade": 1,
+            "Valor": "R$689,00"
+          },
+          {
+            "Descrição": "Termômetro digital infravermelho",
+            "Quantidade": 5,
+            "Valor": "R$159,90"
+          }
+        ],
+        "Valor Total": "R$8038,50"
       }
     },
     {
@@ -303,76 +922,6 @@
             }
           ],
           "Valor Total": "R$ 4.658,00"
-        }
-      }
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67890123000145",
-          "Data": "25/01/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": "R$ 1.101,60"
-            },
-            {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": "R$ 420,00"
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": "R$ 1.519,20"
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": "R$ 1.680,00"
-            }
-          ],
-          "Valor Total": "R$ 4.658,00"
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Restaurante e Buffet Sabores do Brasil Ltda",
-      "cnpj": null,
-      "data": "14/02/2024",
-      "valor_total": "R$8.500,00"
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Móveis Escritório Confort",
-          "CNPJ": "66.777.888/000199",
-          "Data": "28 de outubro de 2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cadeira presidente ergonômica",
-              "Quantidade": 5,
-              "Valor": "R$ 1.290,00"
-            },
-            {
-              "Descrição": "Mesa escritório 1,50m c/ gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 850,00"
-            },
-            {
-              "Descrição": "Armário alto 2 portas",
-              "Quantidade": 3,
-              "Valor": "R$ 720,00"
-            },
-            {
-              "Descrição": "Gaveteiro volante 3 gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 380,00"
-            }
-          ],
-          "Valor Total": "R$ 14.760,00"
         }
       }
     },
@@ -485,839 +1034,67 @@
       }
     },
     {
-      "NF-e Razão Social: Indústria Têxtil Fibras d": {
-        "Nota Fiscal": {
-          "fornecedor": "Indústria Têxtil Fibras d",
-          "CNPJ": "90123456000178",
-          "data": "2024-04-20",
-          "lista de itens": [
-            {
-              "descrição": "Tecido algodão cru",
-              "quantidade": 500,
-              "valor": 9450.0
-            },
-            {
-              "descrição": "Linha de costura industrial",
-              "quantidade": 50,
-              "valor": 1200.0
-            },
-            {
-              "descrição": "Zíper nylon 20cm",
-              "quantidade": 20,
-              "valor": 1700.0
-            },
-            {
-              "descrição": "Botão plástico 4 furos",
-              "quantidade": 10,
-              "valor": 1200.0
-            },
-            {
-              "descrição": "Entretela termocolante",
-              "quantidade": 200,
-              "valor": 1700.0
-            }
-          ],
-          "valor total": 15150.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
-          "CNPJ": "22.333.444/000155",
-          "Data": "15/07/2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Consultoria financeira mensal",
-              "Quantidade": 3,
-              "Valor": 4500.0
-            },
-            {
-              "Descrição": "Análise de viabilidade econômica",
-              "Quantidade": 1,
-              "Valor": 8000.0
-            },
-            {
-              "Descrição": "Treinamento equipe comercial",
-              "Quantidade": 2,
-              "Valor": 2500.0
-            },
-            {
-              "Descrição": "Elaboração plano de negócios",
-              "Quantidade": 1,
-              "Valor": 6500.0
-            }
-          ],
-          "Valor Total": 35000.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Limpeza Industrial HigienMax Eireli",
-      "cnpj": null,
-      "data": "10/09/2024",
-      "valor_total": "R$ 1.147,50"
-    },
-    {
-      "fornecedor": null,
-      "cnpj": "88.999.000/0001-11",
-      "data": "25/11/2024",
-      "valor_total": "R$ 65,00"
-    },
-    {
-      "NF-e Razão Social: Indústria Têxtil Fibras d": {
-        "Nota Fiscal": {
-          "Fornecedor": "Indústria Têxtil Fibras d",
-          "CNPJ": "90123456000178",
-          "Data": "2024-04-20",
-          "Lista de Itens": [
-            {
-              "Descrição": "Tecido algodão cru",
-              "Quantidade": 500,
-              "Valor": 18.9
-            },
-            {
-              "Descrição": "Linha de costura industrial",
-              "Quantidade": 50,
-              "Valor": 24.0
-            },
-            {
-              "Descrição": "Zíper nylon 20cm",
-              "Quantidade": 20,
-              "Valor": 85.0
-            },
-            {
-              "Descrição": "Botão plástico 4 furos",
-              "Quantidade": 10,
-              "Valor": 120.0
-            },
-            {
-              "Descrição": "Entretela termocolante",
-              "Quantidade": 200,
-              "Valor": 8.5
-            }
-          ],
-          "Valor Total": 15150.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "DOCUMENTO FISCAL": {
-        "Nota Fiscal": {
-          "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
-          "CNPJ": "78901234000156",
-          "Data": "14.02.2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
-              "Quantidade": null,
-              "Valor": "R$ 8500,00"
-            },
-            {
-              "Descrição": "Bebidas variadas pacote evento",
-              "Quantidade": null,
-              "Valor": "BRL 1.200,00"
-            },
-            {
-              "Descrição": "Decoração temática",
-              "Quantidade": null,
-              "Valor": "BRL 950,00"
-            },
-            {
-              "Descrição": "Garçom adicional diária",
-              "Quantidade": null,
-              "Valor": "R$ 280,00"
-            }
-          ],
-          "Valor Total": "R$ 11.490,00"
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Transportadora Carga Segura S.A.",
-          "CNPJ": "77888999000100",
-          "Data": "12/11/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Frete rodoviário SP-RJ carga fechad",
-              "Quantidade": 2,
-              "Valor": 3200.0
-            },
-            {
-              "Descrição": "Frete rodoviário SP-BH carga fracio",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Seguro transporte",
-              "Quantidade": 7,
-              "Valor": 180.0
-            },
-            {
-              "Descrição": "Taxa de coleta",
-              "Quantidade": 7,
-              "Valor": 150.0
-            }
-          ],
-          "Valor Total": 13160.0
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
-          "CNPJ": "22.333.444/000155",
-          "Data": "15/07/2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Consultoria financeira mensal",
-              "Quantidade": 3,
-              "Valor": 4500.0
-            },
-            {
-              "Descrição": "Análise de viabilidade econômica",
-              "Quantidade": 1,
-              "Valor": 8000.0
-            },
-            {
-              "Descrição": "Treinamento equipe comercial",
-              "Quantidade": 2,
-              "Valor": 2500.0
-            },
-            {
-              "Descrição": "Elaboração plano de negócios",
-              "Quantidade": 1,
-              "Valor": 6500.0
-            }
-          ],
-          "Valor Total": 35000.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Móveis Escritório Conforto ME",
-      "cnpj": "66.777.888/0001-99",
-      "data": null,
-      "valor_total": "R$ 6450,00"
-    },
-    {
-      "DOCUMENTO FISCAL": {
-        "Nota Fiscal": {
-          "Fornecedor": "MedSupply Equipamentos Médicos Eireli",
-          "CNPJ": "56789012000134",
-          "Data": "18/11/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Luva de procedimento látex cx c/100",
-              "Quantidade": 1,
-              "Valor": 42.9
-            },
-            {
-              "Descrição": "Seringa descartável 10ml cx c/100",
-              "Quantidade": 1,
-              "Valor": 1950.0
-            },
-            {
-              "Descrição": "Álcool gel 70% 5 litros",
-              "Quantidade": 1,
-              "Valor": 49.9
-            },
-            {
-              "Descrição": "Máscara cirúrgica tripla cx c/50",
-              "Quantidade": 1,
-              "Valor": 18.9
-            },
-            {
-              "Descrição": "Estetoscópio Littmann Classic Ill",
-              "Quantidade": 1,
-              "Valor": 159.9
-            },
-            {
-              "Descrição": "Termômetro digital infravermelho",
-              "Quantidade": 1,
-              "Valor": 799.5
-            }
-          ],
-          "Valor Total": 8038.5
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Limpeza Industrial HigienMax Eireli",
-      "cnpj": null,
-      "data": "10/09/2024",
-      "valor_total": "R$ 1.147,50"
-    },
-    {
-      "fornecedor": null,
-      "cnpj": "88.999.000/0001-11",
-      "data": "25/11/2024",
-      "valor_total": "R$ 65,00"
-    },
-    {
-      "NF-e Razão Social": {
-        "Fornecedor": "MedSupply Equipamentos Mé",
-        "CNPJ": "56.789.012/000134",
-        "Data": "18/11/23",
+      "NF-e": {
+        "Fornecedor": "Auto Peças Velocidade",
+        "CNPJ": "67890123000145",
+        "Data": "25/01/24",
         "Lista de Itens": [
           {
-            "Descrição": "Luva de procedimento látex cx c/100",
-            "Quantidade": 50,
-            "Valor": "R$42,90"
+            "Descrição": "Óleo motor 5W30 sintético 1L",
+            "Quantidade": 24,
+            "Valor": "R$ 1.101,60"
           },
           {
-            "Descrição": "Seringa descartável 10ml cx c/100",
-            "Quantidade": 30,
-            "Valor": "BRL 65,00"
+            "Descrição": "Filtro de óleo",
+            "Quantidade": 12,
+            "Valor": "R$ 420,00"
           },
           {
-            "Descrição": "Álcool gel 70% 5 litros",
-            "Quantidade": 20,
-            "Valor": "R$ 49,90"
+            "Descrição": "Pastilha de freio dianteira jogo",
+            "Quantidade": 8,
+            "Valor": "R$ 1.519,20"
           },
           {
-            "Descrição": "Máscara cirúrgica tripla cx c/50",
-            "Quantidade": 40,
-            "Valor": "R$ 18,90"
-          },
-          {
-            "Descrição": "Estetoscópio Littmann Classic Ill",
-            "Quantidade": 1,
-            "Valor": "BRL 689,00"
-          },
-          {
-            "Descrição": "Termômetro digital infravermelho",
-            "Quantidade": 5,
-            "Valor": "R$159,90"
+            "Descrição": "Amortecedor dianteiro par",
+            "Quantidade": 4,
+            "Valor": "R$ 1.680,00"
           }
         ],
-        "Valor Total": "R$ 8038,50"
+        "Valor Total": "R$ 4.658,00"
       }
     },
     {
       "DOCUMENTO FISCAL": {
         "Nota Fiscal": {
           "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
-          "CNPJ": "78901234000156",
-          "Data": "14.02.2024",
+          "CNPJ": "78.901.234/000156",
+          "Data": "14/02/2024",
           "Lista de Itens": [
             {
-              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
-              "Quantidade": 1,
-              "Valor": "R$ 8500,00"
+              "Descrição": "Bebidas variadas pacote evento",
+              "Quantidade": null,
+              "Valor": "R$ 1.200,00"
             },
             {
-              "Descrição": "Bebidas variadas pacote evento",
-              "Quantidade": 1,
-              "Valor": "BRL 1.200,00"
+              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
+              "Quantidade": null,
+              "Valor": "R$ 8.500,00"
             },
             {
               "Descrição": "Decoração temática",
-              "Quantidade": 1,
-              "Valor": "BRL 950,00"
+              "Quantidade": null,
+              "Valor": "R$ 950,00"
             },
             {
               "Descrição": "Garçom adicional diária",
-              "Quantidade": 1,
-              "Valor": "R$ 280,00"
+              "Quantidade": null,
+              "Valor": "R$ 840,00"
             }
           ],
           "Valor Total": "R$ 11.490,00"
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Transportadora Carga Segura S.A.",
-          "CNPJ": "77888999000100",
-          "Data": "12/11/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Frete rodoviário SP-RJ carga fechad",
-              "Quantidade": 2,
-              "Valor": 3200.0
-            },
-            {
-              "Descrição": "Frete rodoviário SP-BH carga fracio",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Seguro transporte",
-              "Quantidade": 7,
-              "Valor": 180.0
-            },
-            {
-              "Descrição": "Taxa de coleta",
-              "Quantidade": 7,
-              "Valor": 150.0
-            }
-          ],
-          "Valor Total": 13160.0
-        }
-      }
-    },
-    {
-      "NF-e Razão Social: Indústria Têxtil Fibras d": {
-        "Nota Fiscal": {
-          "fornecedor": "Indústria Têxtil Fibras d",
-          "CNPJ": "90123456000178",
-          "data": "2024-04-20",
-          "lista de itens": [
-            {
-              "descrição": "Tecido algodão cru",
-              "quantidade": 500,
-              "valor": 18.9
-            },
-            {
-              "descrição": "Linha de costura industrial",
-              "quantidade": 50,
-              "valor": 24.0
-            },
-            {
-              "descrição": "Zíper nylon 20cm",
-              "quantidade": 20,
-              "valor": 85.0
-            },
-            {
-              "descrição": "Botão plástico 4 furos",
-              "quantidade": 10,
-              "valor": 120.0
-            },
-            {
-              "descrição": "Entretela termocolante",
-              "quantidade": 200,
-              "valor": 8.5
-            }
-          ],
-          "valor total": 15150.0
         },
         "Contrato de Prestação de Serviços": null,
         "Relatório de Manutenção": null
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Tech Solutions Ltda",
-          "CNPJ": "12.345.678/0001-90",
-          "Data": "15/03/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Notebook Dell Inspiron 15",
-              "Quantidade": 5,
-              "Valor": 3899.99
-            },
-            {
-              "Descrição": "Mouse sem fio Logitech M280",
-              "Quantidade": 10,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Teclado mecânico Redragon Kumara",
-              "Quantidade": 8,
-              "Valor": 249.0
-            },
-            {
-              "Descrição": "Monitor LG 24 polegadas Full HD",
-              "Quantidade": 5,
-              "Valor": 899.0
-            },
-            {
-              "Descrição": "Cabo HDMI 2.0 1,8m",
-              "Quantidade": 15,
-              "Valor": 29.9
-            }
-          ],
-          "Valor Total": 25791.45
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Móveis Escritório Conforto ME",
-      "cnpj": "66.777.888/0001-99",
-      "data": null,
-      "valor_total": "R$ 6450,00"
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67.890.123/000145",
-          "Data": "25.01.2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": "R$ 1.101,60"
-            },
-            {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": "R$ 420,00"
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": "R$ 1.519,20"
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": "R$ 1.680,00"
-            }
-          ],
-          "Valor Total": "R$ 4.658,00"
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
-          "CNPJ": "22.333.444/000155",
-          "Data": "15/07/2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Consultoria financeira mensal",
-              "Quantidade": 3,
-              "Valor": 4500.0
-            },
-            {
-              "Descrição": "Análise de viabilidade econômica",
-              "Quantidade": 1,
-              "Valor": 8000.0
-            },
-            {
-              "Descrição": "Treinamento equipe comercial",
-              "Quantidade": 2,
-              "Valor": 2500.0
-            },
-            {
-              "Descrição": "Elaboração plano de negócios",
-              "Quantidade": 1,
-              "Valor": 6500.0
-            }
-          ],
-          "Valor Total": 35000.0
-        }
-      }
-    },
-    {
-      "DOCUMENTO FISCAL": {
-        "Nota Fiscal": {
-          "Fornecedor": "MedSupply Equipamentos Médicos Eireli",
-          "CNPJ": "56789012000134",
-          "Data": "18/11/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Luva de procedimento látex cx c/100",
-              "Quantidade": 1,
-              "Valor": 42.9
-            },
-            {
-              "Descrição": "Seringa descartável 10ml cx c/100",
-              "Quantidade": 1,
-              "Valor": 1950.0
-            },
-            {
-              "Descrição": "Álcool gel 70% 5 litros",
-              "Quantidade": 1,
-              "Valor": 49.9
-            },
-            {
-              "Descrição": "Máscara cirúrgica tripla cx c/50",
-              "Quantidade": 1,
-              "Valor": 18.9
-            },
-            {
-              "Descrição": "Estetoscópio Littmann Classic Ill",
-              "Quantidade": 1,
-              "Valor": 159.9
-            },
-            {
-              "Descrição": "Termômetro digital infravermelho",
-              "Quantidade": 1,
-              "Valor": 799.5
-            }
-          ],
-          "Valor Total": 8038.5
-        }
-      }
-    },
-    {
-      "NF-e Razão Social": {
-        "Nota Fiscal": {
-          "Fornecedor": "Indústria Têxtil Fibras d",
-          "CNPJ": "90123456000178",
-          "Data": "2024-04-20",
-          "Lista de Itens": [
-            {
-              "Descrição": "Tecido algodão cru",
-              "Quantidade": 500,
-              "Valor": 18.9
-            },
-            {
-              "Descrição": "Linha de costura industrial",
-              "Quantidade": 50,
-              "Valor": 24.0
-            },
-            {
-              "Descrição": "Zíper nylon 20cm",
-              "Quantidade": 20,
-              "Valor": 85.0
-            },
-            {
-              "Descrição": "Botão plástico 4 furos",
-              "Quantidade": 10,
-              "Valor": 120.0
-            },
-            {
-              "Descrição": "Entretela termocolante",
-              "Quantidade": 200,
-              "Valor": 8.5
-            }
-          ],
-          "Valor Total": 15150.0
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Limpeza Industrial HigienMax Eireli",
-      "cnpj": null,
-      "data": "10/09/2024",
-      "valor_total": "R$ 1.147,50"
-    },
-    {
-      "NF-e": {
-        "Fornecedor": "MedSupply Equipamentos Mé",
-        "CNPJ": "56.789.012/000134",
-        "Data": "18/11/23",
-        "Lista de Itens": [
-          {
-            "Descrição": "Luva de procedimento látex cx c/100",
-            "Quantidade": 50,
-            "Valor": "R$42,90"
-          },
-          {
-            "Descrição": "Seringa descartável 10ml cx c/100",
-            "Quantidade": 30,
-            "Valor": "BRL 65,00"
-          },
-          {
-            "Descrição": "Álcool gel 70% 5 litros",
-            "Quantidade": 20,
-            "Valor": "R$ 49,90"
-          },
-          {
-            "Descrição": "Máscara cirúrgica tripla cx c/50",
-            "Quantidade": 40,
-            "Valor": "R$ 18,90"
-          },
-          {
-            "Descrição": "Estetoscópio Littmann Classic Ill",
-            "Quantidade": 1,
-            "Valor": "BRL 689,00"
-          },
-          {
-            "Descrição": "Termômetro digital infravermelho",
-            "Quantidade": 5,
-            "Valor": "R$159,90"
-          }
-        ],
-        "Valor Total": "R$ 8038,50"
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
-          "CNPJ": "22.333.444/000155",
-          "Data": "15/07/2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Consultoria financeira mensal",
-              "Quantidade": 3,
-              "Valor": 4500.0
-            },
-            {
-              "Descrição": "Análise de viabilidade econômica",
-              "Quantidade": 1,
-              "Valor": 8000.0
-            },
-            {
-              "Descrição": "Treinamento equipe comercial",
-              "Quantidade": 2,
-              "Valor": 2500.0
-            },
-            {
-              "Descrição": "Elaboração plano de negócios",
-              "Quantidade": 1,
-              "Valor": 6500.0
-            }
-          ],
-          "Valor Total": 35000.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "fornecedor": null,
-      "cnpj": "88.999.000/0001-11",
-      "data": "25/11/2024",
-      "valor_total": "R$ 65,00"
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67890123000145",
-          "Data": "25/01/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": "R$ 1.101,60"
-            },
-            {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": "R$ 420,00"
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": "R$ 1.519,20"
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": "R$ 1.680,00"
-            }
-          ],
-          "Valor Total": "R$ 4.658,00"
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Restaurante e Buffet Sabores do Brasil Ltda",
-      "cnpj": null,
-      "data": "14/02/2024",
-      "valor_total": "R$8.500,00"
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Tech Solutions Ltda",
-          "CNPJ": "12.345.678/0001-90",
-          "Data": "15/03/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Notebook Dell Inspiron 15",
-              "Quantidade": 5,
-              "Valor": 3899.99
-            },
-            {
-              "Descrição": "Mouse sem fio Logitech M280",
-              "Quantidade": 10,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Teclado mecânico Redragon Kumara",
-              "Quantidade": 8,
-              "Valor": 249.0
-            },
-            {
-              "Descrição": "Monitor LG 24 polegadas Full HD",
-              "Quantidade": 5,
-              "Valor": 899.0
-            },
-            {
-              "Descrição": "Cabo HDMI 2.0 1,8m",
-              "Quantidade": 15,
-              "Valor": 29.9
-            }
-          ],
-          "Valor Total": 25791.45
-        }
-      }
-    },
-    {
-      "DOCUMENTO FISCAL": {
-        "Nota Fiscal": {
-          "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
-          "CNPJ": "78901234000156",
-          "Data": "14.02.2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
-              "Quantidade": 1,
-              "Valor": "R$ 8500,00"
-            },
-            {
-              "Descrição": "Bebidas variadas pacote evento",
-              "Quantidade": 1,
-              "Valor": "BRL 1.200,00"
-            },
-            {
-              "Descrição": "Decoração temática",
-              "Quantidade": 1,
-              "Valor": "BRL 950,00"
-            },
-            {
-              "Descrição": "Garçom adicional diária",
-              "Quantidade": 1,
-              "Valor": "R$ 280,00"
-            }
-          ],
-          "Valor Total": "R$ 11.490,00"
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Transportadora Carga Segura S.A.",
-          "CNPJ": "77888999000100",
-          "Data": "12/11/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Frete rodoviário SP-RJ carga fechad",
-              "Quantidade": 2,
-              "Valor": 3200.0
-            },
-            {
-              "Descrição": "Frete rodoviário SP-BH carga fracio",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Seguro transporte",
-              "Quantidade": 7,
-              "Valor": 180.0
-            },
-            {
-              "Descrição": "Taxa de coleta",
-              "Quantidade": 7,
-              "Valor": 150.0
-            }
-          ],
-          "Valor Total": 13160.0
-        }
       }
     },
     {
@@ -1357,647 +1134,39 @@
       }
     },
     {
-      "NF-e": {
+      "NF-e Razão Social": {
         "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67.890.123/000145",
-          "Data": "25.01.2024",
+          "Fornecedor": "Indústria Têxtil Fibras d",
+          "CNPJ": "90123456000178",
+          "Data": "2024-04-20",
           "Lista de Itens": [
             {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": "R$ 1.101,60"
+              "Descrição": "Tecido algodão cru",
+              "Quantidade": 500,
+              "Valor": 18.9
             },
             {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": "R$ 420,00"
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": "R$ 1.519,20"
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": "R$ 1.680,00"
-            }
-          ],
-          "Valor Total": "R$ 4.658,00"
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Limpeza Industrial HigienMax Eireli",
-      "cnpj": null,
-      "data": "10/09/2024",
-      "valor_total": "R$ 1.147,50"
-    },
-    {
-      "fornecedor": "Fornecedor: Móveis Escritório Conforto ME",
-      "cnpj": "66.777.888/0001-99",
-      "data": null,
-      "valor_total": "R$ 6450,00"
-    },
-    {
-      "fornecedor": null,
-      "cnpj": "88.999.000/0001-11",
-      "data": "25/11/2024",
-      "valor_total": "R$ 65,00"
-    },
-    {
-      "DOCUMENTO FISCAL": {
-        "Nota Fiscal": {
-          "Fornecedor": "MedSupply Equipamentos Médicos Eireli",
-          "CNPJ": "56789012000134",
-          "Data": "18/11/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Luva de procedimento látex cx c/100",
-              "Quantidade": null,
-              "Valor": "R$ 42,90"
-            },
-            {
-              "Descrição": "Seringa descartável 10ml cx c/100",
-              "Quantidade": null,
-              "Valor": "R$ 65,00"
-            },
-            {
-              "Descrição": "Álcool gel 70% 5 litros",
-              "Quantidade": null,
-              "Valor": "R$ 49,90"
-            },
-            {
-              "Descrição": "Máscara cirúrgica tripla cx c/50",
-              "Quantidade": null,
-              "Valor": "R$ 18,90"
-            },
-            {
-              "Descrição": "Estetoscópio Littmann Classic Ill",
-              "Quantidade": null,
-              "Valor": null
-            },
-            {
-              "Descrição": "Termômetro digital infravermelho",
-              "Quantidade": null,
-              "Valor": "R$ 159,90"
-            }
-          ],
-          "Valor Total": "R$ 8.038,50"
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "DOCUMENTO FISCAL": {
-        "Nota Fiscal": {
-          "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
-          "CNPJ": "78901234000156",
-          "Data": "14.02.2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
-              "Quantidade": 1,
-              "Valor": "R$ 8500,00"
-            },
-            {
-              "Descrição": "Bebidas variadas pacote evento",
-              "Quantidade": 1,
-              "Valor": "BRL 1.200,00"
-            },
-            {
-              "Descrição": "Decoração temática",
-              "Quantidade": 1,
-              "Valor": "BRL 950,00"
-            },
-            {
-              "Descrição": "Garçom adicional diária",
-              "Quantidade": 1,
-              "Valor": "R$ 280,00"
-            }
-          ],
-          "Valor Total": "R$ 11.490,00"
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Transportadora Carga Segura S.A.",
-          "CNPJ": "77888999000100",
-          "Data": "12/11/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Frete rodoviário SP-RJ carga fechad",
-              "Quantidade": 2,
-              "Valor": 3200.0
-            },
-            {
-              "Descrição": "Frete rodoviário SP-BH carga fracio",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Seguro transporte",
-              "Quantidade": 7,
-              "Valor": 180.0
-            },
-            {
-              "Descrição": "Taxa de coleta",
-              "Quantidade": 7,
-              "Valor": 150.0
-            }
-          ],
-          "Valor Total": 13160.0
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Móveis Escritório Conforto ME",
-      "cnpj": "66.777.888/0001-99",
-      "data": null,
-      "valor_total": "R$ 6450,00"
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Agropecuária Campo Verde Ltda",
-          "CNPJ": "33.444.555/0001-66",
-          "Data": "22-08-2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Ração bovina engorda 40kg",
+              "Descrição": "Linha de costura industrial",
               "Quantidade": 50,
-              "Valor": 98.9
+              "Valor": 24.0
             },
             {
-              "Descrição": "Sal mineral bovino 30kg",
-              "Quantidade": 30,
+              "Descrição": "Zíper nylon 20cm",
+              "Quantidade": 20,
               "Valor": 85.0
             },
             {
-              "Descrição": "Vermífugo bovino 1L",
-              "Quantidade": 20,
-              "Valor": 145.0
-            },
-            {
-              "Descrição": "Vacina aftosa dose",
-              "Quantidade": 100,
-              "Valor": 3.5
-            },
-            {
-              "Descrição": "Arame farpado rolo 500m",
+              "Descrição": "Botão plástico 4 furos",
               "Quantidade": 10,
-              "Valor": 420.0
+              "Valor": 120.0
+            },
+            {
+              "Descrição": "Entretela termocolante",
+              "Quantidade": 200,
+              "Valor": 8.5
             }
           ],
-          "Valor Total": 13745.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "NF-e": {
-        "Fornecedor": "Auto Peças Velocidade",
-        "CNPJ": "67890123000145",
-        "Data": "25/01/24",
-        "Lista de Itens": [
-          {
-            "Descrição": "Óleo motor 5W30 sintético 1L",
-            "Quantidade": 24,
-            "Valor": "R$ 45,90"
-          },
-          {
-            "Descrição": "Filtro de óleo",
-            "Quantidade": 12,
-            "Valor": "R$ 35,00"
-          },
-          {
-            "Descrição": "Pastilha de freio dianteira jogo",
-            "Quantidade": 8,
-            "Valor": "R$ 189,90"
-          },
-          {
-            "Descrição": "Amortecedor dianteiro par",
-            "Quantidade": 4,
-            "Valor": "R$ 420,00"
-          }
-        ],
-        "Valor Total": "R$ 4.658,00"
-      }
-    },
-    {
-      "NF-e": {
-        "Fornecedor": "MedSupply Equipamentos Mé",
-        "CNPJ": "56.789.012/000134",
-        "Data": "18/11/23",
-        "Lista de Itens": [
-          {
-            "Descrição": "Luva de procedimento látex cx c/100",
-            "Quantidade": 50,
-            "Valor": "R$42,90"
-          },
-          {
-            "Descrição": "Seringa descartável 10ml cx c/100",
-            "Quantidade": 30,
-            "Valor": "BRL 65,00"
-          },
-          {
-            "Descrição": "Álcool gel 70% 5 litros",
-            "Quantidade": 20,
-            "Valor": "R$ 49,90"
-          },
-          {
-            "Descrição": "Máscara cirúrgica tripla cx c/50",
-            "Quantidade": 40,
-            "Valor": "R$ 18,90"
-          },
-          {
-            "Descrição": "Estetoscópio Littmann Classic Ill",
-            "Quantidade": 1,
-            "Valor": "BRL 689,00"
-          },
-          {
-            "Descrição": "Termômetro digital infravermelho",
-            "Quantidade": 5,
-            "Valor": "R$159,90"
-          }
-        ],
-        "Valor Total": "R$ 8038,50"
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Restaurante e Buffet Sabores do Brasil Ltda",
-      "cnpj": null,
-      "data": "14/02/2024",
-      "valor_total": "R$8.500,00"
-    },
-    {
-      "DOCUMENTO FISCAL": {
-        "Nota Fiscal": {
-          "Fornecedor": "MedSupply Equipamentos Médicos Eireli",
-          "CNPJ": "56789012000134",
-          "Data": "18/11/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Luva de procedimento látex cx c/100",
-              "Quantidade": null,
-              "Valor": "R$ 42,90"
-            },
-            {
-              "Descrição": "Seringa descartável 10ml cx c/100",
-              "Quantidade": null,
-              "Valor": "R$ 65,00"
-            },
-            {
-              "Descrição": "Álcool gel 70% 5 litros",
-              "Quantidade": null,
-              "Valor": "R$ 49,90"
-            },
-            {
-              "Descrição": "Máscara cirúrgica tripla cx c/50",
-              "Quantidade": null,
-              "Valor": "R$ 18,90"
-            },
-            {
-              "Descrição": "Estetoscópio Littmann Classic Ill",
-              "Quantidade": null,
-              "Valor": null
-            },
-            {
-              "Descrição": "Termômetro digital infravermelho",
-              "Quantidade": null,
-              "Valor": "R$ 159,90"
-            }
-          ],
-          "Valor Total": "R$ 8.038,50"
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
-          "CNPJ": "22.333.444/000155",
-          "Data": "15/07/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Consultoria financeira mensal",
-              "Quantidade": 3,
-              "Valor": "R$4.500,00"
-            },
-            {
-              "Descrição": "Análise de viabilidade econômica",
-              "Quantidade": 1,
-              "Valor": "R$8.000,00"
-            },
-            {
-              "Descrição": "Treinamento equipe comercial 8h",
-              "Quantidade": 2,
-              "Valor": "R$2.500,00"
-            },
-            {
-              "Descrição": "Elaboração plano de negócios",
-              "Quantidade": 1,
-              "Valor": "R$6.500,00"
-            }
-          ],
-          "Valor Total": "R$35.000,00"
-        }
-      }
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Móveis Escritório Confort",
-          "CNPJ": "66.777.888/000199",
-          "Data": "28 de outubro de 2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cadeira presidente ergonômica",
-              "Quantidade": 5,
-              "Valor": "R$ 1.290,00"
-            },
-            {
-              "Descrição": "Mesa escritório 1,50m c/ gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 850,00"
-            },
-            {
-              "Descrição": "Armário alto 2 portas",
-              "Quantidade": 3,
-              "Valor": "R$ 720,00"
-            },
-            {
-              "Descrição": "Gaveteiro volante 3 gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 380,00"
-            }
-          ],
-          "Valor Total": "R$ 14.760,00"
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Tech Solutions Ltda",
-          "CNPJ": "12.345.678/0001-90",
-          "Data": "15/03/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Notebook Dell Inspiron 15",
-              "Quantidade": 5,
-              "Valor": 3899.99
-            },
-            {
-              "Descrição": "Mouse sem fio Logitech M280",
-              "Quantidade": 10,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Teclado mecânico Redragon Kumara",
-              "Quantidade": 8,
-              "Valor": 249.0
-            },
-            {
-              "Descrição": "Monitor LG 24 polegadas Full HD",
-              "Quantidade": 5,
-              "Valor": 899.0
-            },
-            {
-              "Descrição": "Cabo HDMI 2.0 1,8m",
-              "Quantidade": 15,
-              "Valor": 29.9
-            }
-          ],
-          "Valor Total": 25791.45
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67.890.123/000145",
-          "Data": "25.01.2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": 45.9
-            },
-            {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": 35.0
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": 189.9
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": 420.0
-            }
-          ],
-          "Valor Total": 4658.0
-        }
-      }
-    },
-    {
-      "NF-e": {
-        "Fornecedor": "MedSupply Equipamentos Mé",
-        "CNPJ": "56.789.012/000134",
-        "Data": "18/11/23",
-        "Lista de Itens": [
-          {
-            "Descrição": "Luva de procedimento látex cx c/100",
-            "Quantidade": 50,
-            "Valor": "R$42,90"
-          },
-          {
-            "Descrição": "Seringa descartável 10ml cx c/100",
-            "Quantidade": 30,
-            "Valor": "BRL 65,00"
-          },
-          {
-            "Descrição": "Álcool gel 70% 5 litros",
-            "Quantidade": 20,
-            "Valor": "R$ 49,90"
-          },
-          {
-            "Descrição": "Máscara cirúrgica tripla cx c/50",
-            "Quantidade": 40,
-            "Valor": "R$ 18,90"
-          },
-          {
-            "Descrição": "Estetoscópio Littmann Classic Ill",
-            "Quantidade": 1,
-            "Valor": "BRL 689,00"
-          },
-          {
-            "Descrição": "Termômetro digital infravermelho",
-            "Quantidade": 5,
-            "Valor": "R$159,90"
-          }
-        ],
-        "Valor Total": "R$ 8038,50"
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Construtora Alicerce Forte Ltda",
-          "CNPJ": "45.678.901/0001-23",
-          "Data": "2023-09-05",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cimento CP Il 50kg",
-              "Quantidade": 100,
-              "Valor": 38.9
-            },
-            {
-              "Descrição": "Vergalhão CA-50 10mm barra 12m",
-              "Quantidade": 50,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Tijolo cerâmico 8 furos milheiro",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Areia média mê",
-              "Quantidade": 10,
-              "Valor": 145.0
-            },
-            {
-              "Descrição": "Brita 1 mê",
-              "Quantidade": 8,
-              "Valor": 165.0
-            }
-          ],
-          "Valor Total": 12605.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Tech Solutions Ltda",
-          "CNPJ": "12.345.678/0001-90",
-          "Data": "15/03/23",
-          "Lista de Itens": [
-            {
-              "Descrição": "Notebook Dell Inspiron 15",
-              "Quantidade": 5,
-              "Valor": 3899.99
-            },
-            {
-              "Descrição": "Mouse sem fio Logitech M280",
-              "Quantidade": 10,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Teclado mecânico Redragon Kumara",
-              "Quantidade": 8,
-              "Valor": 249.0
-            },
-            {
-              "Descrição": "Monitor LG 24 polegadas Full HD",
-              "Quantidade": 5,
-              "Valor": 899.0
-            },
-            {
-              "Descrição": "Cabo HDMI 2.0 1,8m",
-              "Quantidade": 15,
-              "Valor": 29.9
-            }
-          ],
-          "Valor Total": 25791.45
-        }
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Agropecuária Campo Verde Ltda",
-          "CNPJ": "33.444.555/0001-66",
-          "Data": "22-08-2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Ração bovina engorda 40kg",
-              "Quantidade": 50,
-              "Valor": 98.9
-            },
-            {
-              "Descrição": "Sal mineral bovino 30kg",
-              "Quantidade": 30,
-              "Valor": 85.0
-            },
-            {
-              "Descrição": "Vermífugo bovino 1L",
-              "Quantidade": 20,
-              "Valor": 145.0
-            },
-            {
-              "Descrição": "Vacina aftosa dose",
-              "Quantidade": 100,
-              "Valor": 3.5
-            },
-            {
-              "Descrição": "Arame farpado rolo 500m",
-              "Quantidade": 10,
-              "Valor": 420.0
-            }
-          ],
-          "Valor Total": 13745.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67.890.123/000145",
-          "Data": "25.01.2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": "R$ 1.101,60"
-            },
-            {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": "R$ 420,00"
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": "R$ 1.519,20"
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": "R$ 1.680,00"
-            }
-          ],
-          "Valor Total": "R$ 4.658,00"
+          "Valor Total": 15150.0
         }
       }
     },
@@ -2006,212 +1175,33 @@
         "Nota Fiscal": {
           "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
           "CNPJ": "22.333.444/000155",
-          "Data": "15/07/24",
+          "Data": "15/07/2024",
           "Lista de Itens": [
             {
               "Descrição": "Consultoria financeira mensal",
               "Quantidade": 3,
-              "Valor": "R$4.500,00"
+              "Valor": 4500.0
             },
             {
               "Descrição": "Análise de viabilidade econômica",
               "Quantidade": 1,
-              "Valor": "R$8.000,00"
+              "Valor": 8000.0
             },
             {
-              "Descrição": "Treinamento equipe comercial 8h",
+              "Descrição": "Treinamento equipe comercial",
               "Quantidade": 2,
-              "Valor": "R$2.500,00"
+              "Valor": 2500.0
             },
             {
               "Descrição": "Elaboração plano de negócios",
               "Quantidade": 1,
-              "Valor": "R$6.500,00"
+              "Valor": 6500.0
             }
           ],
-          "Valor Total": "R$35.000,00"
+          "Valor Total": 35000.0
         },
         "Contrato de Prestação de Serviços": null,
         "Relatório de Manutenção": null
-      }
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67890123000145",
-          "Data": "25/01/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": "R$ 1.101,60"
-            },
-            {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": "R$ 420,00"
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": "R$ 1.519,20"
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": "R$ 1.680,00"
-            }
-          ],
-          "Valor Total": "R$ 4.658,00"
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Restaurante e Buffet Sabores do Brasil Ltda",
-      "cnpj": null,
-      "data": "14/02/2024",
-      "valor_total": "R$8.500,00"
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Construtora Alicerce Forte Ltda",
-          "CNPJ": "45.678.901/0001-23",
-          "Data": "2023-09-05",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cimento CP Il 50kg",
-              "Quantidade": 100,
-              "Valor": 38.9
-            },
-            {
-              "Descrição": "Vergalhão CA-50 10mm barra 12m",
-              "Quantidade": 50,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Tijolo cerâmico 8 furos milheiro",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Areia média mê",
-              "Quantidade": 10,
-              "Valor": 145.0
-            },
-            {
-              "Descrição": "Brita 1 mê",
-              "Quantidade": 8,
-              "Valor": 165.0
-            }
-          ],
-          "Valor Total": 12605.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Móveis Escritório Confort",
-          "CNPJ": "66.777.888/000199",
-          "Data": "28 de outubro de 2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cadeira presidente ergonômica",
-              "Quantidade": 5,
-              "Valor": "R$ 1.290,00"
-            },
-            {
-              "Descrição": "Mesa escritório 1,50m c/ gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 850,00"
-            },
-            {
-              "Descrição": "Armário alto 2 portas",
-              "Quantidade": 3,
-              "Valor": "R$ 720,00"
-            },
-            {
-              "Descrição": "Gaveteiro volante 3 gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 380,00"
-            }
-          ],
-          "Valor Total": "R$ 14.760,00"
-        }
-      }
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Auto Peças Velocidade",
-          "CNPJ": "67890123000145",
-          "Data": "25/01/24",
-          "Lista de Itens": [
-            {
-              "Descrição": "Óleo motor 5W30 sintético 1L",
-              "Quantidade": 24,
-              "Valor": "R$ 1.101,60"
-            },
-            {
-              "Descrição": "Filtro de óleo",
-              "Quantidade": 12,
-              "Valor": "R$ 420,00"
-            },
-            {
-              "Descrição": "Pastilha de freio dianteira jogo",
-              "Quantidade": 8,
-              "Valor": "R$ 1.519,20"
-            },
-            {
-              "Descrição": "Amortecedor dianteiro par",
-              "Quantidade": 4,
-              "Valor": "R$ 1.680,00"
-            }
-          ],
-          "Valor Total": "R$ 4.658,00"
-        }
-      }
-    },
-    {
-      "fornecedor": "Fornecedor: Restaurante e Buffet Sabores do Brasil Ltda",
-      "cnpj": null,
-      "data": "14/02/2024",
-      "valor_total": "R$8.500,00"
-    },
-    {
-      "NF-e": {
-        "Nota Fiscal": {
-          "Fornecedor": "Móveis Escritório Confort",
-          "CNPJ": "66.777.888/000199",
-          "Data": "28 de outubro de 2024",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cadeira presidente ergonômica",
-              "Quantidade": 5,
-              "Valor": "R$ 1.290,00"
-            },
-            {
-              "Descrição": "Mesa escritório 1,50m c/ gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 850,00"
-            },
-            {
-              "Descrição": "Armário alto 2 portas",
-              "Quantidade": 3,
-              "Valor": "R$ 720,00"
-            },
-            {
-              "Descrição": "Gaveteiro volante 3 gavetas",
-              "Quantidade": 5,
-              "Valor": "R$ 380,00"
-            }
-          ],
-          "Valor Total": "R$ 14.760,00"
-        }
       }
     },
     {
@@ -2248,9 +1238,7 @@
             }
           ],
           "Valor Total": 13745.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
+        }
       }
     },
     {
@@ -2286,6 +1274,506 @@
       }
     },
     {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Limpeza Industrial HigienMax Eireli",
+          "CNPJ": "44.555.666/000177",
+          "Data": "10/09/2024",
+          "Itens": [
+            {
+              "Descrição": "Detergente industrial 5L",
+              "Quantidade": null,
+              "Valor": 987.0
+            },
+            {
+              "Descrição": "Desinfetante concentrado 5L",
+              "Quantidade": null,
+              "Valor": 45.9
+            },
+            {
+              "Descrição": "Papel higiênico rolão 300m fardo c/8",
+              "Quantidade": null,
+              "Valor": 68.0
+            },
+            {
+              "Descrição": "Saco de lixo 100L pct c/100",
+              "Quantidade": null,
+              "Valor": 55.0
+            },
+            {
+              "Descrição": "Luva de borracha par",
+              "Quantidade": null,
+              "Valor": 12.9
+            },
+            {
+              "Descrição": "Rodo alumínio 60cm",
+              "Quantidade": null,
+              "Valor": 35.0
+            }
+          ],
+          "Valor Total": 5157.5
+        }
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Padaria e Confeitaria Doce Sabor ME",
+          "CNPJ": "88.999.000/0001-11",
+          "Data": "25/11/2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Pão francês",
+              "Quantidade": "kg",
+              "Valor": null
+            },
+            {
+              "Descrição": "Bolo de chocolate inteiro",
+              "Quantidade": null,
+              "Valor": "R$ 650,00"
+            },
+            {
+              "Descrição": "Salgado frito",
+              "Quantidade": "cento",
+              "Valor": null
+            },
+            {
+              "Descrição": "Café especial",
+              "Quantidade": "kg",
+              "Valor": null
+            },
+            {
+              "Descrição": "Torta salgada grande",
+              "Quantidade": null,
+              "Valor": null
+            }
+          ],
+          "Valor Total": "R$ 2.574,20"
+        }
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Construtora Alicerce Forte Ltda",
+          "CNPJ": "45.678.901/0001-23",
+          "Data": "2023-09-05",
+          "Lista de Itens": [
+            {
+              "Descrição": "Cimento CP Il 50kg",
+              "Quantidade": 100,
+              "Valor": 38.9
+            },
+            {
+              "Descrição": "Vergalhão CA-50 10mm barra 12m",
+              "Quantidade": 50,
+              "Valor": 89.9
+            },
+            {
+              "Descrição": "Tijolo cerâmico 8 furos milheiro",
+              "Quantidade": 5,
+              "Valor": 890.0
+            },
+            {
+              "Descrição": "Areia média mê",
+              "Quantidade": 10,
+              "Valor": 145.0
+            },
+            {
+              "Descrição": "Brita 1 mê",
+              "Quantidade": 8,
+              "Valor": 165.0
+            }
+          ],
+          "Valor Total": 12605.0
+        },
+        "Contrato de Prestação de Serviços": null,
+        "Relatório de Manutenção": null
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
+          "CNPJ": "78901234000156",
+          "Data": "14.02.2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
+              "Quantidade": 1,
+              "Valor": "R$ 8500,00"
+            },
+            {
+              "Descrição": "Bebidas variadas pacote evento",
+              "Quantidade": 1,
+              "Valor": "BRL 1.200,00"
+            },
+            {
+              "Descrição": "Decoração temática",
+              "Quantidade": 1,
+              "Valor": "BRL 950,00"
+            },
+            {
+              "Descrição": "Garçom adicional diária",
+              "Quantidade": 1,
+              "Valor": "R$ 280,00"
+            }
+          ],
+          "Valor Total": "R$ 11.490,00"
+        },
+        "Contrato de Prestação de Serviços": null,
+        "Relatório de Manutenção": null
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Transportadora Carga Segura S.A.",
+          "CNPJ": "77888999000100",
+          "Data": "12/11/24",
+          "Lista de Itens": [
+            {
+              "Descrição": "Frete rodoviário SP-RJ carga fechad",
+              "Quantidade": 2,
+              "Valor": 3200.0
+            },
+            {
+              "Descrição": "Frete rodoviário SP-BH carga fracio",
+              "Quantidade": 5,
+              "Valor": 890.0
+            },
+            {
+              "Descrição": "Seguro transporte",
+              "Quantidade": 7,
+              "Valor": 180.0
+            },
+            {
+              "Descrição": "Taxa de coleta",
+              "Quantidade": 7,
+              "Valor": 150.0
+            }
+          ],
+          "Valor Total": 13160.0
+        }
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Móveis Escritório Conforto ME",
+          "CNPJ": "66.777.888/0001-99",
+          "Data": "28.10.2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Cadeira presidente ergonômica",
+              "Quantidade": null,
+              "Valor": "R$ 6450,00"
+            },
+            {
+              "Descrição": "Mesa escritório 1,50m c/ gavetas",
+              "Quantidade": 1,
+              "Valor": "R$ 4.250,00"
+            },
+            {
+              "Descrição": "Armário alto 2 portas",
+              "Quantidade": 1,
+              "Valor": "R$ 2.160,00"
+            },
+            {
+              "Descrição": "Gaveteiro volante 3 gavetas",
+              "Quantidade": 1,
+              "Valor": "R$ 1.900,00"
+            }
+          ],
+          "Valor Total": "R$ 14.760,00"
+        },
+        "Contrato de Prestação de Serviços": null,
+        "Relatório de Manutenção": null
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "MedSupply Equipamentos Médicos Eireli",
+          "CNPJ": "56789012000134",
+          "Data": "18/11/23",
+          "Lista de Itens": [
+            {
+              "Descrição": "Luva de procedimento látex cx c/100",
+              "Quantidade": null,
+              "Valor": "R$ 42,90"
+            },
+            {
+              "Descrição": "Seringa descartável 10ml cx c/100",
+              "Quantidade": null,
+              "Valor": "R$ 1.950,00"
+            },
+            {
+              "Descrição": "Álcool gel 70% 5 litros",
+              "Quantidade": null,
+              "Valor": "R$ 49,90"
+            },
+            {
+              "Descrição": "Máscara cirúrgica tripla cx c/50",
+              "Quantidade": null,
+              "Valor": "R$ 18,90"
+            },
+            {
+              "Descrição": "Estetoscópio Littmann Classic Ill",
+              "Quantidade": null,
+              "Valor": null
+            },
+            {
+              "Descrição": "Termômetro digital infravermelho",
+              "Quantidade": null,
+              "Valor": "R$ 159,90"
+            }
+          ],
+          "Valor Total": "R$ 8.038,50"
+        }
+      }
+    },
+    {
+      "NF-e Razão Social": {
+        "Nota Fiscal": {
+          "Fornecedor": "Indústria Têxtil Fibras d",
+          "CNPJ": "90123456000178",
+          "Data": "2024-04-20",
+          "Lista de Itens": [
+            {
+              "Descrição": "Tecido algodão cru",
+              "Quantidade": 500,
+              "Valor": 18.9
+            },
+            {
+              "Descrição": "Linha de costura industrial",
+              "Quantidade": 50,
+              "Valor": 24.0
+            },
+            {
+              "Descrição": "Zíper nylon 20cm",
+              "Quantidade": 20,
+              "Valor": 85.0
+            },
+            {
+              "Descrição": "Botão plástico 4 furos",
+              "Quantidade": 10,
+              "Valor": 120.0
+            },
+            {
+              "Descrição": "Entretela termocolante",
+              "Quantidade": 200,
+              "Valor": 8.5
+            }
+          ],
+          "Valor Total": 15150.0
+        }
+      }
+    },
+    {
+      "NF-e": {
+        "Fornecedor": "MedSupply Equipamentos Mé",
+        "CNPJ": "56.789.012/000134",
+        "Data": "18/11/23",
+        "Lista de Itens": [
+          {
+            "Descrição": "Luva de procedimento látex cx c/100",
+            "Quantidade": 50,
+            "Valor": "R$42,90"
+          },
+          {
+            "Descrição": "Seringa descartável 10ml cx c/100",
+            "Quantidade": 30,
+            "Valor": "BRL 65,00"
+          },
+          {
+            "Descrição": "Álcool gel 70% 5 litros",
+            "Quantidade": 20,
+            "Valor": "R$ 49,90"
+          },
+          {
+            "Descrição": "Máscara cirúrgica tripla cx c/50",
+            "Quantidade": 40,
+            "Valor": "R$ 18,90"
+          },
+          {
+            "Descrição": "Estetoscópio Littmann Classic Ill",
+            "Quantidade": 1,
+            "Valor": "BRL 689,00"
+          },
+          {
+            "Descrição": "Termômetro digital infravermelho",
+            "Quantidade": 5,
+            "Valor": "R$159,90"
+          }
+        ],
+        "Valor Total": "R$ 8038,50"
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Tech Solutions Ltda",
+          "CNPJ": "12.345.678/0001-90",
+          "Data": "15/03/23",
+          "Lista de Itens": [
+            {
+              "Descrição": "Notebook Dell Inspiron 15",
+              "Quantidade": 5,
+              "Valor": 3899.99
+            },
+            {
+              "Descrição": "Mouse sem fio Logitech M280",
+              "Quantidade": 10,
+              "Valor": 89.9
+            },
+            {
+              "Descrição": "Teclado mecânico Redragon Kumara",
+              "Quantidade": 8,
+              "Valor": 249.0
+            },
+            {
+              "Descrição": "Monitor LG 24 polegadas Full HD",
+              "Quantidade": 5,
+              "Valor": 899.0
+            },
+            {
+              "Descrição": "Cabo HDMI 2.0 1,8m",
+              "Quantidade": 15,
+              "Valor": 29.9
+            }
+          ],
+          "Valor Total": 25791.45
+        }
+      }
+    },
+    {
+      "NF-e Razão Social": {
+        "Fornecedor": "Auto Peças Velocidade",
+        "CNPJ": "67.890.123/000145",
+        "Data": "25.01.2024",
+        "Lista de Itens": [
+          {
+            "Descrição": "Óleo motor 5W30 sintético 1L",
+            "Quantidade": 24,
+            "Valor": "R$ 1.101,60"
+          },
+          {
+            "Descrição": "Filtro de óleo",
+            "Quantidade": 12,
+            "Valor": "R$ 420,00"
+          },
+          {
+            "Descrição": "Pastilha de freio dianteira jogo",
+            "Quantidade": 8,
+            "Valor": "R$ 1.519,20"
+          },
+          {
+            "Descrição": "Amortecedor dianteiro par",
+            "Quantidade": 4,
+            "Valor": "R$ 1.680,00"
+          }
+        ],
+        "Valor Total": "R$ 4.658,00"
+      }
+    },
+    {
+      "NF-e": {
+        "Fornecedor": "Auto Peças Velocidade",
+        "CNPJ": "67890123000145",
+        "Data": "25/01/24",
+        "Lista de Itens": [
+          {
+            "Descrição": "Óleo motor 5W30 sintético 1L",
+            "Quantidade": 24,
+            "Valor": "R$ 45,90"
+          },
+          {
+            "Descrição": "Filtro de óleo",
+            "Quantidade": 12,
+            "Valor": "R$ 35,00"
+          },
+          {
+            "Descrição": "Pastilha de freio dianteira jogo",
+            "Quantidade": 8,
+            "Valor": "R$ 189,90"
+          },
+          {
+            "Descrição": "Amortecedor dianteiro par",
+            "Quantidade": 4,
+            "Valor": "R$ 420,00"
+          }
+        ],
+        "Valor Total": "R$ 4.658,00"
+      }
+    },
+    {
+      "DOCUMENTO FISCAL": {
+        "Nota Fiscal": {
+          "Fornecedor": "Restaurante e Buffet Sabores do Brasil Ltda",
+          "CNPJ": "78.901.234/000156",
+          "Data": "14/02/2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Bebidas variadas pacote evento",
+              "Quantidade": null,
+              "Valor": "R$ 1.200,00"
+            },
+            {
+              "Descrição": "Serviço de buffet completo p/ 100 pessoas",
+              "Quantidade": null,
+              "Valor": "R$ 8.500,00"
+            },
+            {
+              "Descrição": "Decoração temática",
+              "Quantidade": null,
+              "Valor": "R$ 950,00"
+            },
+            {
+              "Descrição": "Garçom adicional diária",
+              "Quantidade": null,
+              "Valor": "R$ 840,00"
+            }
+          ],
+          "Valor Total": "R$ 11.490,00"
+        },
+        "Contrato de Prestação de Serviços": null,
+        "Relatório de Manutenção": null
+      }
+    },
+    {
+      "NF-e": {
+        "Nota Fiscal": {
+          "Fornecedor": "Móveis Escritório Confort",
+          "CNPJ": "66.777.888/000199",
+          "Data": "28 de outubro de 2024",
+          "Lista de Itens": [
+            {
+              "Descrição": "Cadeira presidente ergonômica",
+              "Quantidade": 5,
+              "Valor": "R$ 1.290,00"
+            },
+            {
+              "Descrição": "Mesa escritório 1,50m c/ gavetas",
+              "Quantidade": 5,
+              "Valor": "R$ 850,00"
+            },
+            {
+              "Descrição": "Armário alto 2 portas",
+              "Quantidade": 3,
+              "Valor": "R$ 720,00"
+            },
+            {
+              "Descrição": "Gaveteiro volante 3 gavetas",
+              "Quantidade": 5,
+              "Valor": "R$ 380,00"
+            }
+          ],
+          "Valor Total": "R$ 14.760,00"
+        }
+      }
+    },
+    {
       "FATURA": {
         "Nota Fiscal": {
           "Fornecedor": "Agropecuária Campo Verde Ltda",
@@ -2319,119 +1807,189 @@
             }
           ],
           "Valor Total": 13745.0
+        },
+        "Contrato de Prestação de Serviços": null,
+        "Relatório de Manutenção": null
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
+          "CNPJ": "22.333.444/000155",
+          "Data": "15/07/24",
+          "Lista de Itens": [
+            {
+              "Descrição": "Consultoria financeira mensal",
+              "Quantidade": 3,
+              "Valor": "R$4.500,00"
+            },
+            {
+              "Descrição": "Análise de viabilidade econômica",
+              "Quantidade": 1,
+              "Valor": "R$8.000,00"
+            },
+            {
+              "Descrição": "Treinamento equipe comercial 8h",
+              "Quantidade": 2,
+              "Valor": "R$2.500,00"
+            },
+            {
+              "Descrição": "Elaboração plano de negócios",
+              "Quantidade": 1,
+              "Valor": "R$6.500,00"
+            }
+          ],
+          "Valor Total": "R$35.000,00"
         }
       }
     },
     {
       "FATURA": {
         "Nota Fiscal": {
-          "fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
+          "Fornecedor": "Construtora Alicerce Forte Ltda",
+          "CNPJ": "45.678.901/0001-23",
+          "Data": "2023-09-05",
+          "Lista de Itens": [
+            {
+              "Descrição": "Cimento CP Il 50kg",
+              "Quantidade": 100,
+              "Valor": 38.9
+            },
+            {
+              "Descrição": "Vergalhão CA-50 10mm barra 12m",
+              "Quantidade": 50,
+              "Valor": 89.9
+            },
+            {
+              "Descrição": "Tijolo cerâmico 8 furos milheiro",
+              "Quantidade": 5,
+              "Valor": 890.0
+            },
+            {
+              "Descrição": "Areia média mê",
+              "Quantidade": 10,
+              "Valor": 145.0
+            },
+            {
+              "Descrição": "Brita 1 mê",
+              "Quantidade": 8,
+              "Valor": 165.0
+            }
+          ],
+          "Valor Total": 12605.0
+        }
+      }
+    },
+    {
+      "NF-e Razão Social: Indústria Têxtil Fibras d": {
+        "Nota Fiscal": {
+          "Fornecedor": "Indústria Têxtil Fibras d",
+          "CNPJ": "90123456000178",
+          "Data": "2024-04-20",
+          "Lista de Itens": [
+            {
+              "Descrição": "Tecido algodão cru",
+              "Quantidade": 500,
+              "Valor": 18.9
+            },
+            {
+              "Descrição": "Linha de costura industrial",
+              "Quantidade": 50,
+              "Valor": 24.0
+            },
+            {
+              "Descrição": "Zíper nylon 20cm",
+              "Quantidade": 20,
+              "Valor": 85.0
+            },
+            {
+              "Descrição": "Botão plástico 4 furos",
+              "Quantidade": 10,
+              "Valor": 120.0
+            },
+            {
+              "Descrição": "Entretela termocolante",
+              "Quantidade": 200,
+              "Valor": 8.5
+            }
+          ],
+          "Valor Total": 15150.0
+        },
+        "Contrato de Prestação de Serviços": null,
+        "Relatório de Manutenção": null
+      }
+    },
+    {
+      "FATURA": {
+        "Nota Fiscal": {
+          "Fornecedor": "Consultoria Empresarial Sucesso Total S.A.",
           "CNPJ": "22.333.444/000155",
-          "data": "15/07/24",
-          "lista de itens": [
+          "Data": "15/07/2024",
+          "Lista de Itens": [
             {
-              "descrição": "Consultoria financeira mensal",
-              "quantidade": 3,
-              "valor": "R$4.500,00"
+              "Descrição": "Consultoria financeira mensal",
+              "Quantidade": 3,
+              "Valor": 4500.0
             },
             {
-              "descrição": "Análise de viabilidade econômica",
-              "quantidade": 1,
-              "valor": "R$8.000,00"
+              "Descrição": "Análise de viabilidade econômica",
+              "Quantidade": 1,
+              "Valor": 8000.0
             },
             {
-              "descrição": "Treinamento equipe comercial 8h",
-              "quantidade": 2,
-              "valor": "R$2.500,00"
+              "Descrição": "Treinamento equipe comercial",
+              "Quantidade": 2,
+              "Valor": 2500.0
             },
             {
-              "descrição": "Elaboração plano de negócios",
-              "quantidade": 1,
-              "valor": "R$6.500,00"
+              "Descrição": "Elaboração plano de negócios",
+              "Quantidade": 1,
+              "Valor": 6500.0
             }
           ],
-          "valor total": "R$35.000,00"
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
+          "Valor Total": 35000.0
+        }
       }
     },
     {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Construtora Alicerce Forte Ltda",
-          "CNPJ": "45.678.901/0001-23",
-          "Data": "2023-09-05",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cimento CP Il 50kg",
-              "Quantidade": 100,
-              "Valor": 38.9
-            },
-            {
-              "Descrição": "Vergalhão CA-50 10mm barra 12m",
-              "Quantidade": 50,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Tijolo cerâmico 8 furos milheiro",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Areia média mê",
-              "Quantidade": 10,
-              "Valor": 145.0
-            },
-            {
-              "Descrição": "Brita 1 mê",
-              "Quantidade": 8,
-              "Valor": 165.0
-            }
-          ],
-          "Valor Total": 12605.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
-      }
-    },
-    {
-      "FATURA": {
-        "Nota Fiscal": {
-          "Fornecedor": "Construtora Alicerce Forte Ltda",
-          "CNPJ": "45.678.901/0001-23",
-          "Data": "2023-09-05",
-          "Lista de Itens": [
-            {
-              "Descrição": "Cimento CP Il 50kg",
-              "Quantidade": 100,
-              "Valor": 38.9
-            },
-            {
-              "Descrição": "Vergalhão CA-50 10mm barra 12m",
-              "Quantidade": 50,
-              "Valor": 89.9
-            },
-            {
-              "Descrição": "Tijolo cerâmico 8 furos milheiro",
-              "Quantidade": 5,
-              "Valor": 890.0
-            },
-            {
-              "Descrição": "Areia média mê",
-              "Quantidade": 10,
-              "Valor": 145.0
-            },
-            {
-              "Descrição": "Brita 1 mê",
-              "Quantidade": 8,
-              "Valor": 165.0
-            }
-          ],
-          "Valor Total": 12605.0
-        },
-        "Contrato de Prestação de Serviços": null,
-        "Relatório de Manutenção": null
+      "DOCUMENTO FISCAL": {
+        "Fornecedor": "Limpeza Industrial HigienMax Eireli",
+        "CNPJ": "44.555.666/000177",
+        "Data": "10/09/2024",
+        "Itens": [
+          {
+            "Descrição": "Detergente industrial 5L",
+            "Quantidade": null,
+            "Valor": 987.0
+          },
+          {
+            "Descrição": "Desinfetante concentrado 5L",
+            "Quantidade": null,
+            "Valor": 45.9
+          },
+          {
+            "Descrição": "Papel higiênico rolão 300m fardo c/8",
+            "Quantidade": null,
+            "Valor": 68.0
+          },
+          {
+            "Descrição": "Saco de lixo 100L pct c/100",
+            "Quantidade": null,
+            "Valor": 55.0
+          },
+          {
+            "Descrição": "Luva de borracha par",
+            "Quantidade": null,
+            "Valor": 12.9
+          },
+          {
+            "Descrição": "Rodo alumínio 60cm",
+            "Quantidade": null,
+            "Valor": 35.0
+          }
+        ],
+        "Valor Total": 5157.5
       }
     }
   ]

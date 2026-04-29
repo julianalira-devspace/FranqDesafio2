@@ -1,4 +1,13 @@
+import os
+import logging
 from dotenv import load_dotenv
+
+# Configurar logging para mostrar mensagens INFO e acima
+logging.basicConfig(
+    level=logging.INFO,
+    format='%(levelname)s: %(message)s'
+)
+
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import JsonOutputParser
@@ -6,19 +15,22 @@ from langgraph.graph import StateGraph, START, END
 from langchain_core.runnables import RunnableConfig
 from typing import Literal, TypedDict, Dict
 from pdf2image import convert_from_path
-import save_json as save
-import json_adapter as adapter
+from src import save_json as save
+from src import json_adapter as adapter
 import pytesseract
 import asyncio
-import os
-import logging
 
 load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
 
-# Lazy initialization of expensive objects
 _model = None
 _embeddings = None
+
+metrics = {
+    "fallback": 0,
+    "total": 0,
+    "fallback_rate": 0.0
+}
 
 def get_model():
     global _model
@@ -36,7 +48,6 @@ def get_embeddings():
         _embeddings = OpenAIEmbeddings()
     return _embeddings
 
-# Load all PDF files from the data/raw folder
 def extract_text_ocr(pdf_path):
     images = convert_from_path(pdf_path)
     text = ""
@@ -53,6 +64,10 @@ def data_ingestion():
         if f.endswith(".pdf")
     ]
 
+    if not data:
+        logging.warning("Nenhum arquivo PDF encontrado em data/raw")
+        return []
+
     documents = []
 
     for file in data:
@@ -60,7 +75,7 @@ def data_ingestion():
             text = extract_text_ocr(file)
 
             if not text.strip():
-                logging.warning("OCR falhou: %s", file)
+                logging.error("OCR falhou: %s", file)
 
             documents.append({
                 "text": text,
@@ -72,7 +87,6 @@ def data_ingestion():
 
     return documents
     
-
 class Route(TypedDict):
     classification: Literal[
         "Nota Fiscal", 
@@ -155,9 +169,10 @@ class DocumentProcessor:
         parser = self.adapter.parsers.get(classification)
 
         if not parser:
-            return None
+            return None, False
 
         parsed = parser(text)
+        fallback_used = False
 
         if self.adapter.needs_fallback(parsed):
             logging.info("Fallback LLM → %s", classification)
@@ -166,8 +181,9 @@ class DocumentProcessor:
                 "classification": classification,
                 "requirements": requirements
             }, config)
+            fallback_used = True
 
-        return parsed
+        return parsed, fallback_used
 
 router = prompt_classify_files | get_model().with_structured_output(Route)
 extract_chain = prompt_extract_json | get_model() | JsonOutputParser()
@@ -190,14 +206,22 @@ async def extraction_node(estado: State, config=RunnableConfig):
         return {}
 
     processor = DocumentProcessor(extract_chain)
-    parsed = await processor.process(
+    parsed, fallback_used = await processor.process(
         estado["file"],
         classification,
         requirements,
         config
     )
 
+    if parsed is None:
+        logging.warning("Não foi possível processar o documento: %s", estado["file"][:100])
+        return {"resposta": None}
+
     save.save_classification_json(parsed, classification)
+    metrics["total"] += 1
+
+    if fallback_used:
+        metrics["fallback"] += 1
 
     return {"resposta": parsed}
 
@@ -217,12 +241,44 @@ grafo.add_edge("extract", END)
 app = grafo.compile()
 
 async def main():
+    logging.info("Iniciando processamento de documentos...")
     documents = data_ingestion()
     requirements = classification_requirements_text
-    for doc in documents:
-        await app.ainvoke(
-            {"file": doc["text"], "requirements": requirements}
+
+    logging.info(f"Encontrados {len(documents)} documentos para processar")
+
+    if not documents:
+        logging.info("Nenhum documento encontrado para processar.")
+        return
+
+    for i, doc in enumerate(documents, 1):
+        logging.info(f"Processando documento {i}/{len(documents)}: {doc['source']}")
+        try:
+            await asyncio.wait_for(
+                app.ainvoke({"file": doc["text"], "requirements": requirements}),
+                timeout=120
+            )
+            logging.info(f"Documento {i} processado com sucesso")
+        except asyncio.TimeoutError:
+            logging.error("Timeout no processamento do documento: %s", doc["source"])
+        except asyncio.CancelledError:
+            logging.warning("Processamento cancelado pelo usuário: %s", doc["source"])
+            return
+        except Exception as e:
+            logging.exception("Erro ao processar documento %s: %s", doc["source"], e)
+
+    # Calcular taxa de fallback ao final do processamento
+    if metrics["total"] > 0:
+        metrics["fallback_rate"] = metrics["fallback"] / metrics["total"]
+        logging.info(f"Processamento concluído. Total: {metrics['total']}, Fallback: {metrics['fallback']}, Taxa: {metrics['fallback_rate']:.2%}")
+        if metrics["fallback_rate"] > 0.2:
+            logging.warning(
+                "Taxa de fallback alta: %.2f. A acurácia está baixa e o modelo precisa ser revisto.",
+                metrics["fallback_rate"]
             )
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    try:
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        logging.warning("Execução interrompida pelo usuário")

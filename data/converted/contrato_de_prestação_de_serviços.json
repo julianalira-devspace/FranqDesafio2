@@ -13,6 +13,132 @@
     },
     {
       "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
+        "contratante": {
+          "nome": "Ana Paula Ribeiro Costa MEI",
+          "cnpj_cpf": "01234987000110",
+          "endereco": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
+        },
+        "contratada": {
+          "nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
+          "cnpj_cpf": "12.345.876/0001-21",
+          "endereco": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
+        },
+        "objeto_do_contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
+        "data_de_vigencia": "01-03-2024 a 30 de junho de 2024",
+        "valor_mensal": "R$ 3200,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Maria Aparecida Santos Silva",
+          "CNPJ": "123.456.789-00",
+          "Endereço": "Rua das Acácias, 234, Jardim América, Ribeirão Preto - SP, CEP 14020-270"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Advocacia Especializada Dr. Roberto Mendes",
+          "CNPJ": "45.678.901/0001-23",
+          "Endereço": "Av. Presidente Vargas, 1200, Sala 501, Centro, Ribeirão Preto - SP, CEP 14010-060"
+        },
+        "Objeto do Contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "Data de Vigência": {
+          "Início": "10-02-2024",
+          "Término": "2024-08-10"
+        },
+        "Valor Mensal": "R$ 2.800,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Shopping Center Vitória Mall S.A.",
+          "CNPJ": "56.789.432/0001-65",
+          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
+          "CNPJ": "67.890.321/0001-76",
+          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
+        },
+        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "Data de Vigência": {
+          "Início": "01/07/2024",
+          "Término": "2026-06-30"
+        },
+        "Valor Mensal": "52.000,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Escola Infantil Pequenos Gênios Ltda",
+          "CNPJ": "67.890.321/0001-76",
+          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "NutriKids Alimentação Escolar Eireli",
+          "CNPJ": "78.901.210/0001-87",
+          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
+        },
+        "Objeto do Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
+        "Data de Vigência": {
+          "Início": "05/02/2024",
+          "Término": "20/12/2024"
+        },
+        "Valor Mensal": "28.500,00"
+      }
+    },
+    {
+      "ACORDO DE SERVIÇOS": {
+        "Parte A": "Tech Solutions Ltda",
+        "Parte B": "CloudServ Tecnologia S.A.",
+        "CNPJ Parte A": "12.345.678/0001-90",
+        "CNPJ Parte B": "98.765.432/0001-10",
+        "Endereço Parte A": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP",
+        "Endereço Parte B": "Rua da Consolação, 2800, Consolação, São Paulo - SP",
+        "CEP Parte A": "01310-100",
+        "CEP Parte B": "01416-000",
+        "Objeto do Contrato": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
+        "Data de Vigência": "15/01/2024 - 14 de janeiro de 2025",
+        "Valor Mensal": "R$8.500,00"
+      }
+    },
+    {
+      "Contrato de Serviço": {
+        "partes": {
+          "contratante": "Shopping Center Vitória Mall S.A. - 56.789.432/0001-65",
+          "contratado": "Climatizar Ar Condicionado Industrial Ltda - 67.890.321/0001-76"
+        },
+        "objeto do contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "data de vigência": {
+          "de": "01-07-2024",
+          "até": "30/06/2026"
+        },
+        "valor mensal": "R$ 52000,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Supermercados Família Feliz Eireli",
+          "CNPJ": "23.456.789/0001-01",
+          "Endereço": "Av. Brasil, 3200, Centro, Belo Horizonte - MG, CEP 30140-002"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "LimpaTudo Serviços de Limpeza Ltda",
+          "CNPJ": "34.567.890/0001-12",
+          "Endereço": "Rua dos Guajajaras, 450, Funcionários, Belo Horizonte - MG, CEP 30130-170"
+        },
+        "Objeto do Contrato": "Prestação de serviços de limpeza e conservação predial, incluindo limpeza diária de piso, banheiros, vidraças, reposição de materiais de higiene, coleta e destinação de resíduos, em regime de 12 horas diárias, de segunda a sábado.",
+        "Data de Vigência": {
+          "Início": "01 de março de 2024",
+          "Término": "28/02/26"
+        },
+        "Valor Mensal": "R$15.200,00"
+      }
+    },
+    {
+      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
         "Contratante": {
           "Nome": "Ana Paula Ribeiro Costa MEI",
           "CNPJ/CPF": "01234987000110",
@@ -29,425 +155,72 @@
       }
     },
     {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": null
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Shopping Center Vitória Mall S.A.",
-          "CNPJ": "56.789.432/0001-65",
-          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
-        },
-        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
-        "Data de Vigência": {
-          "Início": "01/07/2024",
-          "Término": "2026-06-30"
-        },
-        "Valor Mensal": "52.000,00"
-      }
-    },
-    {
-      "Contrato de Prestação de Serviços": {
-        "Tomador do Serviço": {
-          "Nome": "Escola Infantil Pequenos Gênios Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "NutriKids Alimentação Escolar Eireli",
-          "CNPJ": "78.901.210/0001-87",
-          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
-        },
-        "Objeto do Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
-        "Data de Vigência": {
-          "Início": "05/02/2024",
-          "Término": "20/12/2024"
-        },
-        "Valor Mensal": "28.500,00"
-      }
-    },
-    {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Tech Solutions Ltda",
-        "Parte B": "CloudServ Tecnologia S.A.",
-        "CNPJ Parte A": "12.345.678/0001-90",
-        "CNPJ Parte B": "98.765.432/0001-10",
-        "Endereço Parte A": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP",
-        "Endereço Parte B": "Rua da Consolação, 2800, Consolação, São Paulo - SP",
-        "CEP Parte A": "01310-100",
-        "CEP Parte B": "01416-000",
-        "Objeto do Contrato": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "Data de Vigência": "15/01/2024 - 14 de janeiro de 2025",
-        "Valor Mensal": "R$8.500,00"
-      }
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Supermercados Família Feliz Eireli",
-          "CNPJ": "23.456.789/0001-01",
-          "Endereço": "Av. Brasil, 3200, Centro, Belo Horizonte - MG, CEP 30140-002"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "LimpaTudo Serviços de Limpeza Ltda",
-          "CNPJ": "34.567.890/0001-12",
-          "Endereço": "Rua dos Guajajaras, 450, Funcionários, Belo Horizonte - MG, CEP 30130-170"
-        },
-        "Objeto do Contrato": "Prestação de serviços de limpeza e conservação predial, incluindo limpeza diária de piso, banheiros, vidraças, reposição de materiais de higiene, coleta e destinação de resíduos, em regime de 12 horas diárias, de segunda a sábado.",
-        "Data de Vigência": {
-          "Início": "01 de março de 2024",
-          "Término": "28/02/26"
-        },
-        "Valor Mensal": "R$15.200,00"
-      }
-    },
-    {
-      "Contrato de Serviço": {
-        "partes": {
-          "contratante": "Maria Aparecida Santos Silva - 123.456.789-00",
-          "contratado": "Advocacia Especializada Dr. Roberto Mendes - 45.678.901/0001-23"
-        },
-        "objeto do contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
-        "data de vigência": "2024-02-10 até 10 de agosto de 2024",
-        "valor mensal": "BRL 2.800,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2800,00",
-      "vigencia": null
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Indústria Metalúrgica Aço Forte S.A.",
-          "CNPJ": "56.789.012/0001-34",
-          "Endereço": "Rod. Anhanguera, Km 45, Distrito Industrial, Campinas - SP, CEP 13054-750"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "Vigitec Segurança Patrimonial Ltda",
-          "CNPJ": "67.890.123/0001-45",
-          "Endereço": "Rua Barão de Jaguara, 890, Centro, Campinas - SP, CEP 13015-001"
-        },
-        "Objeto do Contrato": "Prestação de serviços de vigilância patrimonial armada, com cobertura 24 horas, incluindo 12 vigilantes em turnos rotativos, rondas perimetrais, controle de acesso de veículos e pessoas, monitoramento por CFTV e pronta resposta a ocorrências.",
-        "Data de Vigência": {
-          "Início": "01-04-2024",
-          "Término": "31-03-2026"
-        },
-        "Valor Mensal": "R$ 68000,00"
-      }
-    },
-    {
-      "Contrato de Serviço": {
-        "partes": {
-          "contratante": "Restaurante Sabor da Terra Ltda - 78.901.234/0001-56",
-          "contratado": "Criativa Marketing Digital ME - 89.012.345/0001-67"
-        },
-        "objeto do contrato": "Prestação de serviços de marketing digital, incluindo gestão de redes sociais (Instagram, Facebook e TikTok), criação de conteúdo visual e textual, campanhas de mídia paga com verba gerenciada, relatórios analíticos mensais e consultoria estratégica.",
-        "data de vigência": "01-05-2024 até 2025-04-30",
-        "valor mensal": "R$ 4.500,00"
-      }
-    },
-    {
-      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
-        "contratante": {
-          "nome": "Tech Solutions Ltda",
-          "cnpj": "12.345.678/000190",
-          "endereco": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP, CEP 01310-100"
-        },
-        "contratado": {
-          "nome": "CloudServ Tecnologia S.A.",
-          "cnpj": "98765432000110",
-          "endereco": "Rua da Consolação, 2800, Consolação, São Paulo - SP, CEP 01416-000"
-        },
-        "objeto": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "data_vigencia": {
-          "inicio": "2024-01-15",
-          "fim": "2025-01-14"
-        },
-        "valor_mensal": "R$ 8.500,00"
-      }
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Ana Paula Ribeiro Costa MEI",
-          "CNPJ": "01.234.987/0001-10",
-          "Endereço": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR",
-          "CEP": "80020-310"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
-          "CNPJ": "12.345.876/0001-21",
-          "Endereço": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR",
-          "CEP": "80240-000"
-        },
-        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "Data de Vigência": {
-          "Início": "01/03/2024",
-          "Término": "30-06-2024"
-        },
-        "Valor Mensal": "3.200,00"
-      }
-    },
-    {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Ana Paula Ribeiro Costa MEI",
-        "Parte B": "WebDev Curitiba Desenvolvimento de Software Ltda",
-        "CNPJ Parte A": "01.234.987/0001-10",
-        "CNPJ Parte B": "12.345.876/0001-21",
-        "Endereço Parte A": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310",
-        "Endereço Parte B": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000",
-        "Objeto do contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "Data de vigência": "01/03/24 - 30 de junho de 2024",
-        "Valor mensal": "R$ 3.200,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": "10/08/2024"
-    },
-    {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Hospital Regional São Lucas S.A.",
-        "Parte B": "TechMed Sistemas de Informação Ltda",
-        "CNPJ Parte A": "23.098.765/0001-32",
-        "CNPJ Parte B": "34.567.654/0001-43",
-        "Endereço Parte A": "Av. Getúlio Vargas, 5000, Centro, Porto Alegre - RS, CEP 90150-002",
-        "Endereço Parte B": "Rua dos Andradas, 1234, Sala 601, Centro Histórico, Porto Alegre - RS, CEP 90020-015",
-        "Objeto do contrato": "Prestação de serviços de desenvolvimento, implantação e manutenção de sistema de gestão hospitalar integrado (HIS), incluindo módulos de prontuário eletrônico, gestão de leitos, farmácia, faturamento SUS e convênios, com treinamento de usuários e suporte técnico remoto e presencial.",
-        "Data de vigência": "01/06/2024 - 31.05.2026",
-        "Valor mensal": "R$ 45.000,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE terá acesso a analytics detalhados de engajamento e conclusão de cursos.",
-      "contratado": "contratado serão orçadas separadamente.",
-      "valor": "R$ 28.000,00",
-      "vigencia": null
-    },
-    {
-      "Contrato de Serviço": {
-        "contratante": "Shopping Center Vitória Mall S.A.",
-        "CNPJ_contratante": "56.789.432/0001-65",
-        "contratado": "Climatizar Ar Condicionado Industrial Ltda",
-        "CNPJ_contratado": "67.890.321/0001-76",
-        "objeto_do_contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
-        "data_de_vigência": "01-07-2024 até 30/06/2026",
-        "valor_mensal": "R$ 52000,00"
-      }
-    },
-    {
-      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
-        "contratante": {
-          "nome": "Ana Paula Ribeiro Costa MEI",
-          "cnpj_cpf": "01234987000110",
-          "endereco": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
-        },
-        "contratada": {
-          "nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
-          "cnpj_cpf": "12.345.876/0001-21",
-          "endereco": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
-        },
-        "objeto": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "data_vigencia": {
-          "inicio": "01-03-2024",
-          "fim": "30 de junho de 2024"
-        },
-        "valor_mensal": "R$ 3200,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": null
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Shopping Center Vitória Mall S.A.",
-          "CNPJ": "56.789.432/0001-65",
-          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
-        },
-        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
-        "Data de Vigência": {
-          "Início": "01/07/2024",
-          "Término": "2026-06-30"
-        },
-        "Valor Mensal": "52.000,00"
-      }
-    },
-    {
-      "Contrato de Prestação de Serviços": {
-        "Tomador do Serviço": {
-          "Nome": "Escola Infantil Pequenos Gênios Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "NutriKids Alimentação Escolar Eireli",
-          "CNPJ": "78.901.210/0001-87",
-          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
-        },
-        "Objeto do Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
-        "Data de Vigência": {
-          "Início": "05/02/2024",
-          "Término": "20/12/2024"
-        },
-        "Valor Mensal": "28.500,00"
-      }
-    },
-    {
-      "Contrato de Serviço": {
-        "partes": {
-          "contratante": "Shopping Center Vitória Mall S.A. - 56.789.432/0001-65",
-          "contratado": "Climatizar Ar Condicionado Industrial Ltda - 67.890.321/0001-76"
-        },
-        "objeto_do_contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
-        "data_de_vigência": "01-07-2024 até 30/06/2026",
-        "valor_mensal": "R$ 52000,00"
-      }
-    },
-    {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Tech Solutions Ltda",
-        "Parte B": "CloudServ Tecnologia S.A.",
-        "CNPJ Parte A": "12.345.678/0001-90",
-        "CNPJ Parte B": "98.765.432/0001-10",
-        "Endereço Parte A": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP",
-        "Endereço Parte B": "Rua da Consolação, 2800, Consolação, São Paulo - SP",
-        "CEP Parte A": "01310-100",
-        "CEP Parte B": "01416-000",
-        "Objeto do Contrato": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "Data de Vigência": "15/01/2024 - 14 de janeiro de 2025",
-        "Valor Mensal": "R$8.500,00"
-      }
-    },
-    {
-      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
-        "contratante": {
-          "nome": "Ana Paula Ribeiro Costa MEI",
-          "cnpj_cpf": "01234987000110",
-          "endereco": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
-        },
-        "contratada": {
-          "nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
-          "cnpj_cpf": "12.345.876/0001-21",
-          "endereco": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
-        },
-        "objeto": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "data_vigencia": {
-          "inicio": "01-03-2024",
-          "fim": "30 de junho de 2024"
-        },
-        "valor_mensal": "R$ 3200,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": null
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Supermercados Família Feliz Eireli",
-          "CNPJ": "23.456.789/0001-01",
-          "Endereço": "Av. Brasil, 3200, Centro, Belo Horizonte - MG, CEP 30140-002"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "LimpaTudo Serviços de Limpeza Ltda",
-          "CNPJ": "34.567.890/0001-12",
-          "Endereço": "Rua dos Guajajaras, 450, Funcionários, Belo Horizonte - MG, CEP 30130-170"
-        },
-        "Objeto do Contrato": "Prestação de serviços de limpeza e conservação predial, incluindo limpeza diária de piso, banheiros, vidraças, reposição de materiais de higiene, coleta e destinação de resíduos, em regime de 12 horas diárias, de segunda a sábado.",
-        "Data de Vigência": {
-          "Início": "01 de março de 2024",
-          "Término": "28/02/26"
-        },
-        "Valor Mensal": "R$15.200,00"
-      }
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Shopping Center Vitória Mall S.A.",
-          "CNPJ": "56.789.432/0001-65",
-          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
-        },
-        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
-        "Data de Vigência": {
-          "Início": "01/07/2024",
-          "Término": "2026-06-30"
-        },
-        "Valor Mensal": "52.000,00"
-      }
-    },
-    {
-      "Contrato_de_Prestação_de_Serviços": {
-        "Tomador_do_Serviço": {
-          "Nome": "Escola Infantil Pequenos Gênios Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
-        },
-        "Fornecedor_do_Serviço": {
-          "Nome": "NutriKids Alimentação Escolar Eireli",
-          "CNPJ": "78.901.210/0001-87",
-          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
-        },
-        "Objeto_do_Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
-        "Data_de_Vigência": {
-          "Início": "05/02/2024",
-          "Término": "20/12/2024"
-        },
-        "Valor_Mensal": "28.500,00"
-      }
-    },
-    {
       "Contrato de Serviço": {
         "contratante": "Maria Aparecida Santos Silva - 123.456.789-00",
         "contratado": "Advocacia Especializada Dr. Roberto Mendes - 45.678.901/0001-23",
-        "objeto do contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
-        "data de vigência": "2024-02-10 até 10 de agosto de 2024",
-        "valor mensal": "BRL 2.800,00"
+        "objeto_do_contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "data_de_vigência": "2024-02-10 até 10 de agosto de 2024",
+        "valor_mensal": "BRL 2.800,00"
       }
     },
     {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Tech Solutions Ltda",
-        "Parte B": "CloudServ Tecnologia S.A.",
-        "CNPJ Parte A": "12.345.678/0001-90",
-        "CNPJ Parte B": "98.765.432/0001-10",
-        "Endereço Parte A": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP",
-        "Endereço Parte B": "Rua da Consolação, 2800, Consolação, São Paulo - SP",
-        "CEP Parte A": "01310-100",
-        "CEP Parte B": "01416-000",
-        "Objeto do Contrato": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "Data de Vigência": "15/01/2024 - 14 de janeiro de 2025",
-        "Valor Mensal": "R$8.500,00"
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Maria Aparecida Santos Silva",
+          "CNPJ": "123.456.789-00",
+          "Endereço": "Rua das Acácias, 234, Jardim América, Ribeirão Preto - SP, CEP 14020-270"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Advocacia Especializada Dr. Roberto Mendes",
+          "CNPJ": "45.678.901/0001-23",
+          "Endereço": "Av. Presidente Vargas, 1200, Sala 501, Centro, Ribeirão Preto - SP, CEP 14010-060"
+        },
+        "Objeto do Contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "Data de Vigência": {
+          "Início": "10-02-2024",
+          "Término": "2024-08-10"
+        },
+        "Valor Mensal": "R$ 2.800,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Shopping Center Vitória Mall S.A.",
+          "CNPJ": "56.789.432/0001-65",
+          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
+          "CNPJ": "67.890.321/0001-76",
+          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
+        },
+        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "Data de Vigência": {
+          "Início": "01/07/2024",
+          "Término": "2026-06-30"
+        },
+        "Valor Mensal": "52.000,00"
+      }
+    },
+    {
+      "Contrato de Prestação de Serviços": {
+        "contratante": {
+          "nome": "Escola Infantil Pequenos Gênios Ltda",
+          "cnpj": "67.890.321/0001-76",
+          "endereco": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
+        },
+        "contratado": {
+          "nome": "NutriKids Alimentação Escolar Eireli",
+          "cnpj": "78.901.210/0001-87",
+          "endereco": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
+        },
+        "objeto_do_contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
+        "data_de_vigencia": {
+          "inicio": "05/02/2024",
+          "termino": "20/12/2024"
+        },
+        "valor_mensal": "28.500,00"
       }
     },
     {
@@ -462,172 +235,6 @@
       }
     },
     {
-      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
-        "contratante": {
-          "nome": "Ana Paula Ribeiro Costa MEI",
-          "cnpj_cpf": "01234987000110",
-          "endereco": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
-        },
-        "contratada": {
-          "nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
-          "cnpj_cpf": "12.345.876/0001-21",
-          "endereco": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
-        },
-        "objeto": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "data_vigencia": {
-          "inicio": "01-03-2024",
-          "fim": "30 de junho de 2024"
-        },
-        "valor_mensal": "R$ 3200,00"
-      }
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Supermercados Família Feliz Eireli",
-          "CNPJ": "23.456.789/0001-01",
-          "Endereço": "Av. Brasil, 3200, Centro, Belo Horizonte - MG, CEP 30140-002"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "LimpaTudo Serviços de Limpeza Ltda",
-          "CNPJ": "34.567.890/0001-12",
-          "Endereço": "Rua dos Guajajaras, 450, Funcionários, Belo Horizonte - MG, CEP 30130-170"
-        },
-        "Objeto do Contrato": "Prestação de serviços de limpeza e conservação predial, incluindo limpeza diária de piso, banheiros, vidraças, reposição de materiais de higiene, coleta e destinação de resíduos, em regime de 12 horas diárias, de segunda a sábado.",
-        "Data de Vigência": {
-          "Início": "01 de março de 2024",
-          "Término": "28/02/26"
-        },
-        "Valor Mensal": "R$15.200,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": null
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2800,00",
-      "vigencia": null
-    },
-    {
-      "Contrato de Serviço": {
-        "contratante": "Maria Aparecida Santos Silva - 123.456.789-00",
-        "contratado": "Advocacia Especializada Dr. Roberto Mendes - 45.678.901/0001-23",
-        "objeto do contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
-        "data de vigência": "2024-02-10 até 10 de agosto de 2024",
-        "valor mensal": "BRL 2.800,00"
-      }
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Indústria Metalúrgica Aço Forte S.A.",
-          "CNPJ": "56.789.012/0001-34",
-          "Endereço": "Rod. Anhanguera, Km 45, Distrito Industrial, Campinas - SP, CEP 13054-750"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "Vigitec Segurança Patrimonial Ltda",
-          "CNPJ": "67.890.123/0001-45",
-          "Endereço": "Rua Barão de Jaguara, 890, Centro, Campinas - SP, CEP 13015-001"
-        },
-        "Objeto do Contrato": "Prestação de serviços de vigilância patrimonial armada, com cobertura 24 horas, incluindo 12 vigilantes em turnos rotativos, rondas perimetrais, controle de acesso de veículos e pessoas, monitoramento por CFTV e pronta resposta a ocorrências.",
-        "Data de Vigência": {
-          "Início": "01-04-2024",
-          "Término": "31-03-2026"
-        },
-        "Valor Mensal": "R$ 68000,00"
-      }
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Shopping Center Vitória Mall S.A.",
-          "CNPJ": "56.789.432/0001-65",
-          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
-        },
-        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
-        "Data de Vigência": {
-          "Início": "01/07/2024",
-          "Término": "2026-06-30"
-        },
-        "Valor Mensal": "52.000,00"
-      }
-    },
-    {
-      "Contrato de Serviço": {
-        "partes": {
-          "contratante": "Shopping Center Vitória Mall S.A. - 56.789.432/0001-65",
-          "contratado": "Climatizar Ar Condicionado Industrial Ltda - 67.890.321/0001-76"
-        },
-        "objeto do contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
-        "data de vigência": "01-07-2024 até 30/06/2026",
-        "valor mensal": "R$ 52000,00"
-      }
-    },
-    {
-      "Contrato de Serviço": {
-        "partes": {
-          "contratante": "Restaurante Sabor da Terra Ltda - 78.901.234/0001-56",
-          "contratado": "Criativa Marketing Digital ME - 89.012.345/0001-67"
-        },
-        "objeto do contrato": "Prestação de serviços de marketing digital, incluindo gestão de redes sociais (Instagram, Facebook e TikTok), criação de conteúdo visual e textual, campanhas de mídia paga com verba gerenciada, relatórios analíticos mensais e consultoria estratégica.",
-        "data de vigência": "01-05-2024 até 2025-04-30",
-        "valor mensal": "R$ 4.500,00"
-      }
-    },
-    {
-      "Contrato de Prestação de Serviços": {
-        "Tomador do Serviço": {
-          "Nome": "Escola Infantil Pequenos Gênios Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "NutriKids Alimentação Escolar Eireli",
-          "CNPJ": "78.901.210/0001-87",
-          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
-        },
-        "Objeto do Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
-        "Data de Vigência": {
-          "Início": "05/02/2024",
-          "Término": "20/12/2024"
-        },
-        "Valor Mensal": "28.500,00"
-      }
-    },
-    {
-      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
-        "contratante": {
-          "nome": "Ana Paula Ribeiro Costa MEI",
-          "cnpj_cpf": "01234987000110",
-          "endereco": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
-        },
-        "contratada": {
-          "nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
-          "cnpj_cpf": "12.345.876/0001-21",
-          "endereco": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
-        },
-        "objeto": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "data_vigencia": "01-03-2024 a 30 de junho de 2024",
-        "valor_mensal": "R$ 3200,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": null
-    },
-    {
       "ACORDO DE SERVIÇOS": {
         "Parte A": "Tech Solutions Ltda",
         "Parte B": "CloudServ Tecnologia S.A.",
@@ -645,102 +252,21 @@
     {
       "INSTRUMENTO PARTICULAR DE CONTRATO": {
         "Tomador do Serviço": {
-          "Nome": "Shopping Center Vitória Mall S.A.",
-          "CNPJ": "56.789.432/0001-65",
-          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
+          "Nome": "Maria Aparecida Santos Silva",
+          "CNPJ": "123.456.789-00",
+          "Endereço": "Rua das Acácias, 234, Jardim América, Ribeirão Preto - SP, CEP 14020-270"
         },
         "Fornecedor do Serviço": {
-          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
+          "Nome": "Advocacia Especializada Dr. Roberto Mendes",
+          "CNPJ": "45.678.901/0001-23",
+          "Endereço": "Av. Presidente Vargas, 1200, Sala 501, Centro, Ribeirão Preto - SP, CEP 14010-060"
         },
-        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "Objeto do Contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
         "Data de Vigência": {
-          "Início": "01/07/2024",
-          "Término": "2026-06-30"
+          "Início": "10.02.2024",
+          "Término": "10/08/24"
         },
-        "Valor Mensal": "52.000,00"
-      }
-    },
-    {
-      "Contrato_de_Prestação_de_Serviços": {
-        "Tomador_do_Serviço": {
-          "Nome": "Escola Infantil Pequenos Gênios Ltda",
-          "CNPJ": "67.890.321/0001-76",
-          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
-        },
-        "Fornecedor_do_Serviço": {
-          "Nome": "NutriKids Alimentação Escolar Eireli",
-          "CNPJ": "78.901.210/0001-87",
-          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
-        },
-        "Objeto_do_Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
-        "Data_de_Vigência": {
-          "Início": "05/02/2024",
-          "Término": "20/12/2024"
-        },
-        "Valor_Mensal": "28.500,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2800,00",
-      "vigencia": null
-    },
-    {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Supermercados Família Feliz Eireli",
-          "CNPJ": "23.456.789/0001-01",
-          "Endereço": "Av. Brasil, 3200, Centro, Belo Horizonte - MG, CEP 30140-002"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "LimpaTudo Serviços de Limpeza Ltda",
-          "CNPJ": "34.567.890/0001-12",
-          "Endereço": "Rua dos Guajajaras, 450, Funcionários, Belo Horizonte - MG, CEP 30130-170"
-        },
-        "Objeto do Contrato": "Prestação de serviços de limpeza e conservação predial, incluindo limpeza diária de piso, banheiros, vidraças, reposição de materiais de higiene, coleta e destinação de resíduos, em regime de 12 horas diárias, de segunda a sábado.",
-        "Data de Vigência": {
-          "Início": "01 de março de 2024",
-          "Término": "28/02/26"
-        },
-        "Valor Mensal": "R$15.200,00"
-      }
-    },
-    {
-      "Contrato de Prestação de Serviços": {
-        "contratante": {
-          "nome": "Tech Solutions Ltda",
-          "cnpj": "12.345.678/000190",
-          "endereco": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP, CEP 01310-100"
-        },
-        "contratado": {
-          "nome": "CloudServ Tecnologia S.A.",
-          "cnpj": "98765432000110",
-          "endereco": "Rua da Consolação, 2800, Consolação, São Paulo - SP, CEP 01416-000"
-        },
-        "objeto": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "data_vigencia": {
-          "inicio": "2024-01-15",
-          "fim": "2025-01-14"
-        },
-        "valor_mensal": "R$ 8.500,00"
-      }
-    },
-    {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Tech Solutions Ltda",
-        "Parte B": "CloudServ Tecnologia S.A.",
-        "CNPJ Parte A": "12.345.678/0001-90",
-        "CNPJ Parte B": "98.765.432/0001-10",
-        "Endereço Parte A": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP",
-        "Endereço Parte B": "Rua da Consolação, 2800, Consolação, São Paulo - SP",
-        "CEP Parte A": "01310-100",
-        "CEP Parte B": "01416-000",
-        "Objeto do Contrato": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "Data de Vigência": "15/01/2024 - 14 de janeiro de 2025",
-        "Valor Mensal": "R$8.500,00"
+        "Valor Mensal": "R$ 2800,00"
       }
     },
     {
@@ -764,28 +290,6 @@
       }
     },
     {
-      "INSTRUMENTO PARTICULAR DE CONTRATO": {
-        "Tomador do Serviço": {
-          "Nome": "Ana Paula Ribeiro Costa MEI",
-          "CNPJ": "01.234.987/0001-10",
-          "Endereço": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR",
-          "CEP": "80020-310"
-        },
-        "Fornecedor do Serviço": {
-          "Nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
-          "CNPJ": "12.345.876/0001-21",
-          "Endereço": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR",
-          "CEP": "80240-000"
-        },
-        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "Data de Vigência": {
-          "Início": "01/03/2024",
-          "Término": "30-06-2024"
-        },
-        "Valor Mensal": "3.200,00"
-      }
-    },
-    {
       "Contrato de Serviço": {
         "partes": {
           "contratante": "Restaurante Sabor da Terra Ltda - 78.901.234/0001-56",
@@ -795,36 +299,6 @@
         "data de vigência": "01-05-2024 até 2025-04-30",
         "valor mensal": "R$ 4.500,00"
       }
-    },
-    {
-      "Contrato de Serviço": {
-        "contratante": "Maria Aparecida Santos Silva - 123.456.789-00",
-        "contratado": "Advocacia Especializada Dr. Roberto Mendes - 45.678.901/0001-23",
-        "objeto do contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
-        "data de vigência": "2024-02-10 até 10 de agosto de 2024",
-        "valor mensal": "BRL 2.800,00"
-      }
-    },
-    {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Ana Paula Ribeiro Costa MEI",
-        "Parte B": "WebDev Curitiba Desenvolvimento de Software Ltda",
-        "CNPJ Parte A": "01.234.987/0001-10",
-        "CNPJ Parte B": "12.345.876/0001-21",
-        "Endereço Parte A": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba",
-        "Endereço Parte B": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR",
-        "CEP Parte A": "80020-310",
-        "CEP Parte B": "80240-000",
-        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "Data de Vigência": "01/03/24 - 30 de junho de 2024",
-        "Valor Mensal": "R$ 3.200,00"
-      }
-    },
-    {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": "10/08/2024"
     },
     {
       "INSTRUMENTO PARTICULAR DE CONTRATO": {
@@ -847,19 +321,6 @@
       }
     },
     {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Hospital Regional São Lucas S.A.",
-        "Parte B": "TechMed Sistemas de Informação Ltda",
-        "CNPJ Parte A": "23.098.765/0001-32",
-        "CNPJ Parte B": "34.567.654/0001-43",
-        "Endereço Parte A": "Av. Getúlio Vargas, 5000, Centro, Porto Alegre - RS, CEP 90150-002",
-        "Endereço Parte B": "Rua dos Andradas, 1234, Sala 601, Centro Histórico, Porto Alegre - RS, CEP 90020-015",
-        "Objeto do contrato": "Prestação de serviços de desenvolvimento, implantação e manutenção de sistema de gestão hospitalar integrado (HIS), incluindo módulos de prontuário eletrônico, gestão de leitos, farmácia, faturamento SUS e convênios, com treinamento de usuários e suporte técnico remoto e presencial.",
-        "Data de vigência": "01/06/2024 - 31.05.2026",
-        "Valor mensal": "R$ 45.000,00"
-      }
-    },
-    {
       "Contrato de Serviço": {
         "contratante": "Maria Aparecida Santos Silva - 123.456.789-00",
         "contratado": "Advocacia Especializada Dr. Roberto Mendes - 45.678.901/0001-23",
@@ -869,17 +330,22 @@
       }
     },
     {
-      "contratante": "CONTRATANTE terá acesso a analytics detalhados de engajamento e conclusão de cursos.",
-      "contratado": "contratado serão orçadas separadamente.",
-      "valor": "R$ 28.000,00",
-      "vigencia": null
-    },
-    {
-      "Contrato de Prestação de Serviços": {
-        "contratante": "Tech Solutions Ltda, inscrito no CNPJ/CPF sob o nº 12.345.678/000190, com sede em Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP, CEP 01310-100.",
-        "contratado": "CloudServ Tecnologia S.A., inscrito no CNPJ/CPF sob o nº 98765432000110, com sede em Rua da Consolação, 2800, Consolação, São Paulo - SP, CEP 01416-000.",
-        "objeto_do_contrato": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "data_de_vigência": "2024-01-15 a 14.01.2025",
+      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
+        "contratante": {
+          "nome": "Tech Solutions Ltda",
+          "cnpj": "12.345.678/000190",
+          "endereco": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP, CEP 01310-100"
+        },
+        "contratado": {
+          "nome": "CloudServ Tecnologia S.A.",
+          "cnpj": "98765432000110",
+          "endereco": "Rua da Consolação, 2800, Consolação, São Paulo - SP, CEP 01416-000"
+        },
+        "objeto": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
+        "data_vigencia": {
+          "inicio": "2024-01-15",
+          "fim": "2025-01-14"
+        },
         "valor_mensal": "R$ 8.500,00"
       }
     },
@@ -906,12 +372,6 @@
       }
     },
     {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2800,00",
-      "vigencia": null
-    },
-    {
       "ACORDO DE SERVIÇOS": {
         "Parte A": "Ana Paula Ribeiro Costa MEI",
         "Parte B": "WebDev Curitiba Desenvolvimento de Software Ltda",
@@ -929,11 +389,44 @@
     {
       "contratante": "CONTRATANTE.",
       "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
+      "valor": 2800.0,
       "vigencia": "10/08/2024"
     },
     {
-      "Instrumento Particular de Contrato": {
+      "ACORDO DE SERVIÇOS": {
+        "Parte A": "Hospital Regional São Lucas S.A.",
+        "Parte B": "TechMed Sistemas de Informação Ltda",
+        "CNPJ Parte A": "23.098.765/0001-32",
+        "CNPJ Parte B": "34.567.654/0001-43",
+        "Endereço Parte A": "Av. Getúlio Vargas, 5000, Centro, Porto Alegre - RS, CEP 90150-002",
+        "Endereço Parte B": "Rua dos Andradas, 1234, Sala 601, Centro Histórico, Porto Alegre - RS, CEP 90020-015",
+        "Objeto do contrato": "Prestação de serviços de desenvolvimento, implantação e manutenção de sistema de gestão hospitalar integrado (HIS), incluindo módulos de prontuário eletrônico, gestão de leitos, farmácia, faturamento SUS e convênios, com treinamento de usuários e suporte técnico remoto e presencial.",
+        "Data de vigência": "01/06/2024 - 31.05.2026",
+        "Valor mensal": "R$ 45.000,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Maria Aparecida Santos Silva",
+          "CNPJ": "123.456.789-00",
+          "Endereço": "Rua das Acácias, 234, Jardim América, Ribeirão Preto - SP, CEP 14020-270"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Advocacia Especializada Dr. Roberto Mendes",
+          "CNPJ": "45.678.901/0001-23",
+          "Endereço": "Av. Presidente Vargas, 1200, Sala 501, Centro, Ribeirão Preto - SP, CEP 14010-060"
+        },
+        "Objeto do Contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "Data de Vigência": {
+          "Início": "10.02.2024",
+          "Término": "10/08/24"
+        },
+        "Valor Mensal": "R$ 2800,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
         "Tomador do Serviço": {
           "Nome": "Indústria Metalúrgica Aço Forte S.A.",
           "CNPJ": "56.789.012/0001-34",
@@ -964,6 +457,153 @@
       }
     },
     {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Universidade Corporativa Inovação S.A.",
+          "CNPJ": "12.345.876/0001-21",
+          "Endereço": "Av. das Nações Unidas, 12901, Brooklin, São Paulo - SP, CEP 04578-910"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "EduTech Plataformas de Ensino Ltda",
+          "CNPJ": "23.456.765/0001-32",
+          "Endereço": "Rua Gomes de Carvalho, 1306, Vila Olímpia, São Paulo - SP, CEP 04547-005"
+        },
+        "Objeto do Contrato": "Prestação de serviços de licenciamento e customização de plataforma LMS (Learning Management System) para educação corporativa, incluindo hospedagem em nuvem, customização visual, criação de até 50 trilhas de aprendizagem, integração com sistema de RH, e suporte técnico em horário comercial.",
+        "Data de Vigência": {
+          "Início": "01-08-2024",
+          "Término": "31.07.2026"
+        },
+        "Valor Mensal": "R$ 28.000,00"
+      }
+    },
+    {
+      "Contrato de Serviço": {
+        "Cliente": "Shopping Center Vitória Mall S.A. - 56.789.432/0001-65",
+        "Prestador": "Climatizar Ar Condicionado Industrial Ltda - 67.890.321/0001-76",
+        "Objeto do contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "Data de vigência": "01-07-2024 até 30/06/2026",
+        "Valor mensal": "R$ 52000,00"
+      }
+    },
+    {
+      "Contrato de Prestação de Serviços": {
+        "contratante": {
+          "nome": "Tech Solutions Ltda",
+          "cnpj": "12.345.678/000190",
+          "endereco": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP, CEP 01310-100"
+        },
+        "contratado": {
+          "nome": "CloudServ Tecnologia S.A.",
+          "cnpj": "98765432000110",
+          "endereco": "Rua da Consolação, 2800, Consolação, São Paulo - SP, CEP 01416-000"
+        },
+        "objeto": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
+        "data_vigencia": {
+          "inicio": "2024-01-15",
+          "fim": "2025-01-14"
+        },
+        "valor_mensal": "R$ 8.500,00"
+      }
+    },
+    {
+      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
+        "Contratante": {
+          "Nome": "Ana Paula Ribeiro Costa MEI",
+          "CNPJ/CPF": "01234987000110",
+          "Endereço": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
+        },
+        "Contratada": {
+          "Nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
+          "CNPJ/CPF": "12.345.876/0001-21",
+          "Endereço": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
+        },
+        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
+        "Data de Vigência": "01-03-2024 a 30 de junho de 2024",
+        "Valor Mensal": "R$ 3200,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Ana Paula Ribeiro Costa MEI",
+          "CNPJ": "01.234.987/0001-10",
+          "Endereço": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR",
+          "CEP": "80020-310"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
+          "CNPJ": "12.345.876/0001-21",
+          "Endereço": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR",
+          "CEP": "80240-000"
+        },
+        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
+        "Data de Vigência": {
+          "Início": "01/03/2024",
+          "Término": "30-06-2024"
+        },
+        "Valor Mensal": "3.200,00"
+      }
+    },
+    {
+      "ACORDO DE SERVIÇOS": {
+        "Parte A": "Ana Paula Ribeiro Costa MEI",
+        "Parte B": "WebDev Curitiba Desenvolvimento de Software Ltda",
+        "CNPJ Parte A": "01.234.987/0001-10",
+        "CNPJ Parte B": "12.345.876/0001-21",
+        "Endereço Parte A": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba",
+        "Endereço Parte B": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000",
+        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
+        "Data de Vigência": "01/03/24 - 30 de junho de 2024",
+        "Valor Mensal": "R$ 3.200,00"
+      }
+    },
+    {
+      "contratante": "CONTRATANTE.",
+      "contratado": "contratado.",
+      "valor": 2800.0,
+      "vigencia": "10/08/2024"
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Maria Aparecida Santos Silva",
+          "CNPJ": "123.456.789-00",
+          "Endereço": "Rua das Acácias, 234, Jardim América, Ribeirão Preto - SP, CEP 14020-270"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Advocacia Especializada Dr. Roberto Mendes",
+          "CNPJ": "45.678.901/0001-23",
+          "Endereço": "Av. Presidente Vargas, 1200, Sala 501, Centro, Ribeirão Preto - SP, CEP 14010-060"
+        },
+        "Objeto do Contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "Data de Vigência": {
+          "Início": "10-02-2024",
+          "Término": "2024-08-10"
+        },
+        "Valor Mensal": "R$ 2.800,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Shopping Center Vitória Mall S.A.",
+          "CNPJ": "56.789.432/0001-65",
+          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
+          "CNPJ": "67.890.321/0001-76",
+          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
+        },
+        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "Data de Vigência": {
+          "Início": "01/07/2024",
+          "Término": "2026-06-30"
+        },
+        "Valor Mensal": "52.000,00"
+      }
+    },
+    {
       "ACORDO DE SERVIÇOS": {
         "Parte A": "Hospital Regional São Lucas S.A.",
         "Parte B": "TechMed Sistemas de Informação Ltda",
@@ -977,10 +617,119 @@
       }
     },
     {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2800,00",
-      "vigencia": null
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Escola Infantil Pequenos Gênios Ltda",
+          "CNPJ": "67.890.321/0001-76",
+          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "NutriKids Alimentação Escolar Eireli",
+          "CNPJ": "78.901.210/0001-87",
+          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
+        },
+        "Objeto do Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
+        "Data de Vigência": {
+          "Início": "05/02/2024",
+          "Término": "20/12/2024"
+        },
+        "Valor Mensal": "28.500,00"
+      }
+    },
+    {
+      "ACORDO DE SERVIÇOS": {
+        "Parte A": "Tech Solutions Ltda",
+        "Parte B": "CloudServ Tecnologia S.A.",
+        "CNPJ Parte A": "12.345.678/0001-90",
+        "CNPJ Parte B": "98.765.432/0001-10",
+        "Endereço Parte A": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP",
+        "Endereço Parte B": "Rua da Consolação, 2800, Consolação, São Paulo - SP",
+        "CEP Parte A": "01310-100",
+        "CEP Parte B": "01416-000",
+        "Objeto do Contrato": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
+        "Data de Vigência": "15/01/2024 - 14 de janeiro de 2025",
+        "Valor Mensal": "R$8.500,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Universidade Corporativa Inovação S.A.",
+          "CNPJ": "12.345.876/0001-21",
+          "Endereço": "Av. das Nações Unidas, 12901, Brooklin, São Paulo - SP, CEP 04578-910"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "EduTech Plataformas de Ensino Ltda",
+          "CNPJ": "23.456.765/0001-32",
+          "Endereço": "Rua Gomes de Carvalho, 1306, Vila Olímpia, São Paulo - SP, CEP 04547-005"
+        },
+        "Objeto do Contrato": "Prestação de serviços de licenciamento e customização de plataforma LMS (Learning Management System) para educação corporativa, incluindo hospedagem em nuvem, customização visual, criação de até 50 trilhas de aprendizagem, integração com sistema de RH, e suporte técnico em horário comercial.",
+        "Data de Vigência": {
+          "Início": "01-08-2024",
+          "Término": "31.07.2026"
+        },
+        "Valor Mensal": "R$ 28.000,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Supermercados Família Feliz Eireli",
+          "CNPJ": "23.456.789/0001-01",
+          "Endereço": "Av. Brasil, 3200, Centro, Belo Horizonte - MG, CEP 30140-002"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "LimpaTudo Serviços de Limpeza Ltda",
+          "CNPJ": "34.567.890/0001-12",
+          "Endereço": "Rua dos Guajajaras, 450, Funcionários, Belo Horizonte - MG, CEP 30130-170"
+        },
+        "Objeto do Contrato": "Prestação de serviços de limpeza e conservação predial, incluindo limpeza diária de piso, banheiros, vidraças, reposição de materiais de higiene, coleta e destinação de resíduos, em regime de 12 horas diárias, de segunda a sábado.",
+        "Data de Vigência": {
+          "Início": "01 de março de 2024",
+          "Término": "28/02/26"
+        },
+        "Valor Mensal": "R$15.200,00"
+      }
+    },
+    {
+      "Contrato de Serviço": {
+        "contratante": "Maria Aparecida Santos Silva - 123.456.789-00",
+        "contratado": "Advocacia Especializada Dr. Roberto Mendes - 45.678.901/0001-23",
+        "objeto_do_contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "data_de_vigência": "2024-02-10 até 10 de agosto de 2024",
+        "valor_mensal": "BRL 2.800,00"
+      }
+    },
+    {
+      "Contrato de Serviço": {
+        "contratante": "Shopping Center Vitória Mall S.A.",
+        "CNPJ_contratante": "56.789.432/0001-65",
+        "contratado": "Climatizar Ar Condicionado Industrial Ltda",
+        "CNPJ_contratado": "67.890.321/0001-76",
+        "objeto_do_contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "data_de_vigência": "01-07-2024 até 30/06/2026",
+        "valor_mensal": "R$ 52000,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Maria Aparecida Santos Silva",
+          "CNPJ": "123.456.789-00",
+          "Endereço": "Rua das Acácias, 234, Jardim América, Ribeirão Preto - SP, CEP 14020-270"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Advocacia Especializada Dr. Roberto Mendes",
+          "CNPJ": "45.678.901/0001-23",
+          "Endereço": "Av. Presidente Vargas, 1200, Sala 501, Centro, Ribeirão Preto - SP, CEP 14010-060"
+        },
+        "Objeto do Contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "Data de Vigência": {
+          "Início": "10.02.2024",
+          "Término": "10/08/24"
+        },
+        "Valor Mensal": "R$ 2800,00"
+      }
     },
     {
       "INSTRUMENTO PARTICULAR DE CONTRATO": {
@@ -1001,12 +750,6 @@
         },
         "Valor Mensal": "R$ 68000,00"
       }
-    },
-    {
-      "contratante": "CONTRATANTE terá acesso a analytics detalhados de engajamento e conclusão de cursos.",
-      "contratado": "contratado serão orçadas separadamente.",
-      "valor": "R$ 28.000,00",
-      "vigencia": null
     },
     {
       "Contrato de Serviço": {
@@ -1071,36 +814,16 @@
         "Endereço Parte B": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR",
         "CEP Parte A": "80020-310",
         "CEP Parte B": "80240-000",
-        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "Data de Vigência": "01/03/24 - 30 de junho de 2024",
-        "Valor Mensal": "R$ 3.200,00"
+        "Objeto do contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
+        "Data de vigência": "01/03/24 - 30 de junho de 2024",
+        "Valor mensal": "R$ 3.200,00"
       }
     },
     {
       "contratante": "CONTRATANTE.",
       "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
+      "valor": 2800.0,
       "vigencia": "10/08/2024"
-    },
-    {
-      "Contrato de Prestação de Serviços": {
-        "contratante": {
-          "nome": "Tech Solutions Ltda",
-          "cnpj": "12.345.678/000190",
-          "endereco": "Av. Paulista, 1500, Sala 1201, Bela Vista, São Paulo - SP, CEP 01310-100"
-        },
-        "contratado": {
-          "nome": "CloudServ Tecnologia S.A.",
-          "cnpj": "98765432000110",
-          "endereco": "Rua da Consolação, 2800, Consolação, São Paulo - SP, CEP 01416-000"
-        },
-        "objeto": "Prestação de serviços de hospedagem em nuvem, incluindo infraestrutura como serviço (laaS), monitoramento 24/7, backup diário automatizado, suporte técnico especializado e garantia de disponibilidade de 99,9% (SLA).",
-        "data_vigencia": {
-          "inicio": "2024-01-15",
-          "fim": "2025-01-14"
-        },
-        "valor_mensal": "R$ 8.500,00"
-      }
     },
     {
       "ACORDO DE SERVIÇOS": {
@@ -1118,68 +841,111 @@
     {
       "INSTRUMENTO PARTICULAR DE CONTRATO": {
         "Tomador do Serviço": {
-          "Nome": "Ana Paula Ribeiro Costa MEI",
-          "CNPJ": "01.234.987/0001-10",
-          "Endereço": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
+          "Nome": "Universidade Corporativa Inovação S.A.",
+          "CNPJ": "12.345.876/0001-21",
+          "Endereço": "Av. das Nações Unidas, 12901, Brooklin, São Paulo - SP, CEP 04578-910"
         },
         "Fornecedor do Serviço": {
-          "Nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
-          "CNPJ": "12.345.876/0001-21",
-          "Endereço": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
+          "Nome": "EduTech Plataformas de Ensino Ltda",
+          "CNPJ": "23.456.765/0001-32",
+          "Endereço": "Rua Gomes de Carvalho, 1306, Vila Olímpia, São Paulo - SP, CEP 04547-005"
         },
-        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
+        "Objeto do Contrato": "Prestação de serviços de licenciamento e customização de plataforma LMS (Learning Management System) para educação corporativa, incluindo hospedagem em nuvem, customização visual, criação de até 50 trilhas de aprendizagem, integração com sistema de RH, e suporte técnico em horário comercial.",
         "Data de Vigência": {
-          "Início": "01/03/2024",
-          "Término": "30-06-2024"
+          "Início": "01-08-2024",
+          "Término": "31.07.2026"
         },
-        "Valor Mensal": "3.200,00"
+        "Valor Mensal": "R$ 28.000,00"
       }
     },
     {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Ana Paula Ribeiro Costa MEI",
-        "Parte B": "WebDev Curitiba Desenvolvimento de Software Ltda",
-        "CNPJ Parte A": "01.234.987/0001-10",
-        "CNPJ Parte B": "12.345.876/0001-21",
-        "Endereço Parte A": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba",
-        "Endereço Parte B": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR",
-        "CEP Parte A": "80020-310",
-        "CEP Parte B": "80240-000",
-        "Objeto do Contrato": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
-        "Data de Vigência": "01/03/24 - 30 de junho de 2024",
-        "Valor Mensal": "R$ 3.200,00"
+      "Contrato de Serviço": {
+        "Cliente": "Shopping Center Vitória Mall S.A. - 56.789.432/0001-65",
+        "Prestador": "Climatizar Ar Condicionado Industrial Ltda - 67.890.321/0001-76",
+        "Objeto do contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "Data de vigência": "01-07-2024 até 30/06/2026",
+        "Valor mensal": "R$ 52000,00"
       }
     },
     {
-      "contratante": "CONTRATANTE.",
-      "contratado": "contratado.",
-      "valor": "R$ 2.800,00",
-      "vigencia": "10/08/2024"
-    },
-    {
-      "ACORDO DE SERVIÇOS": {
-        "Parte A": "Hospital Regional São Lucas S.A.",
-        "Parte B": "TechMed Sistemas de Informação Ltda",
-        "CNPJ Parte A": "23.098.765/0001-32",
-        "CNPJ Parte B": "34.567.654/0001-43",
-        "Endereço Parte A": "Av. Getúlio Vargas, 5000, Centro, Porto Alegre - RS, CEP 90150-002",
-        "Endereço Parte B": "Rua dos Andradas, 1234, Sala 601, Centro Histórico, Porto Alegre - RS, CEP 90020-015",
-        "Objeto do contrato": "Prestação de serviços de desenvolvimento, implantação e manutenção de sistema de gestão hospitalar integrado (HIS), incluindo módulos de prontuário eletrônico, gestão de leitos, farmácia, faturamento SUS e convênios, com treinamento de usuários e suporte técnico remoto e presencial.",
-        "Data de vigência": "01/06/2024 - 31.05.2026",
-        "Valor mensal": "R$ 45.000,00"
+      "CONTRATO DE PRESTAÇÃO DE SERVIÇOS": {
+        "contratante": {
+          "nome": "Ana Paula Ribeiro Costa MEI",
+          "cnpj": "01234987000110",
+          "endereco": "Rua XV de Novembro, 1234, Sala 12, Centro, Curitiba - PR, CEP 80020-310"
+        },
+        "contratado": {
+          "nome": "WebDev Curitiba Desenvolvimento de Software Ltda",
+          "cnpj": "12.345.876/0001-21",
+          "endereco": "Av. Sete de Setembro, 4698, Batel, Curitiba - PR, CEP 80240-000"
+        },
+        "objeto": "Prestação de serviços de desenvolvimento de loja virtual (e-commerce) personalizada, incluindo design responsivo, integração com meios de pagamento (PIX, cartões e boleto), integração com Correios e transportadoras, painel administrativo, e hospedagem por 12 meses.",
+        "data_vigencia": {
+          "inicio": "01-03-2024",
+          "fim": "30 de junho de 2024"
+        },
+        "valor_mensal": "R$ 3200,00"
       }
     },
     {
-      "contratante": "CONTRATANTE terá acesso a analytics detalhados de engajamento e conclusão de cursos.",
-      "contratado": "contratado serão orçadas separadamente.",
-      "valor": "R$ 28.000,00",
-      "vigencia": null
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Maria Aparecida Santos Silva",
+          "CNPJ": "123.456.789-00",
+          "Endereço": "Rua das Acácias, 234, Jardim América, Ribeirão Preto - SP, CEP 14020-270"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Advocacia Especializada Dr. Roberto Mendes",
+          "CNPJ": "45.678.901/0001-23",
+          "Endereço": "Av. Presidente Vargas, 1200, Sala 501, Centro, Ribeirão Preto - SP, CEP 14010-060"
+        },
+        "Objeto do Contrato": "Prestação de serviços advocatícios para acompanhamento de processo de inventário e partilha de bens, incluindo elaboração de petições, comparecimento a audiências, negociação entre herdeiros e regularização de documentação imobiliária.",
+        "Data de Vigência": {
+          "Início": "10-02-2024",
+          "Término": "2024-08-10"
+        },
+        "Valor Mensal": "R$ 2.800,00"
+      }
     },
     {
-      "contratante": "CONTRATANTE terá acesso a analytics detalhados de engajamento e conclusão de cursos.",
-      "contratado": "contratado serão orçadas separadamente.",
-      "valor": "R$ 28.000,00",
-      "vigencia": null
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Shopping Center Vitória Mall S.A.",
+          "CNPJ": "56.789.432/0001-65",
+          "Endereço": "Av. Américo Buaiz, 200, Enseada do Suá, Vitória - ES, CEP 29050-420"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "Climatizar Ar Condicionado Industrial Ltda",
+          "CNPJ": "67.890.321/0001-76",
+          "Endereço": "Rua José Alexandre Buaiz, 300, Enseada do Suá, Vitória - ES, CEP 29050-545"
+        },
+        "Objeto do Contrato": "Prestação de serviços de manutenção preventiva e corretiva do sistema central de ar condicionado do shopping, incluindo 04 chillers de 500 TR, torres de resfriamento, bombas, dutos e fan-coils das áreas comuns, com visitas técnicas semanais e atendimento emergencial.",
+        "Data de Vigência": {
+          "Início": "01/07/2024",
+          "Término": "2026-06-30"
+        },
+        "Valor Mensal": "52.000,00"
+      }
+    },
+    {
+      "INSTRUMENTO PARTICULAR DE CONTRATO": {
+        "Tomador do Serviço": {
+          "Nome": "Escola Infantil Pequenos Gênios Ltda",
+          "CNPJ": "67.890.321/0001-76",
+          "Endereço": "Rua das Laranjeiras, 890, Laranjeiras, Rio de Janeiro - RJ, CEP 22240-004"
+        },
+        "Fornecedor do Serviço": {
+          "Nome": "NutriKids Alimentação Escolar Eireli",
+          "CNPJ": "78.901.210/0001-87",
+          "Endereço": "Rua Senador Vergueiro, 234, Flamengo, Rio de Janeiro - RJ, CEP 22230-001"
+        },
+        "Objeto do Contrato": "Prestação de serviços de fornecimento de alimentação escolar, incluindo preparo e distribuição de 02 lanches e 01 almoço diários para aproximadamente 120 alunos, com cardápio elaborado por nutricionista, atendimento a restrições alimentares e alergias, e fornecimento de todos os insumos e utensílios.",
+        "Data de Vigência": {
+          "Início": "05/02/2024",
+          "Término": "20/12/2024"
+        },
+        "Valor Mensal": "28.500,00"
+      }
     }
   ]
 }

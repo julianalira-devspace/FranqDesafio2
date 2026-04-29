@@ -6,7 +6,9 @@ from unittest.mock import patch, MagicMock, AsyncMock
 import sys
 
 # Adiciona o diretório raiz ao path para importar módulos
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..'))
+
+import main as main
 
 from main import (
     data_ingestion,
@@ -75,11 +77,15 @@ class TestDataIngestion:
 
         mock_ocr.return_value = ""  # OCR falha
 
-        result = data_ingestion()
+        with patch('main.logging.error') as mock_error:
+            result = data_ingestion()
 
-        assert len(result) == 1
-        assert result[0]["text"] == ""
-        assert result[0]["source"] == pdf_file
+            assert len(result) == 1
+            assert result[0]["text"] == ""
+            assert result[0]["source"] == pdf_file
+            
+            # Verifica que logging.error foi chamado
+            mock_error.assert_called_once_with("OCR falhou: %s", pdf_file)
 
     @patch('main.extract_text_ocr')
     def test_data_ingestion_ocr_exception(self, mock_ocr):
@@ -97,8 +103,11 @@ class TestDataIngestion:
 
     def test_data_ingestion_no_pdfs(self):
         """Testa data_ingestion sem arquivos PDF"""
-        result = data_ingestion()
-        assert result == []
+        with patch('main.logging.warning') as mock_warning:
+            result = data_ingestion()
+
+            assert result == []
+            mock_warning.assert_called_once_with("Nenhum arquivo PDF encontrado em data/raw")
 
 
 class TestDocumentProcessor:
@@ -107,24 +116,25 @@ class TestDocumentProcessor:
     def setup_method(self):
         """Configura processor para testes"""
         self.mock_chain = AsyncMock()
-        self.mock_chain.ainvoke = AsyncMock(return_value={"fornecedor": "Empresa XYZ", "cnpj": "12.345.678/0001-90"})
+        self.mock_chain.ainvoke = AsyncMock(return_value={"fornecedor": "Empresa XYZ", "cnpj": "12.345.678/0001-95"})
         self.processor = DocumentProcessor(self.mock_chain)
 
     @pytest.mark.asyncio
     async def test_process_with_good_adapter_result(self):
         """Testa process quando adapter consegue extrair dados"""
-        text = "Fornecedor: Empresa XYZ\nCNPJ: 12.345.678/0001-90\nData: 15/03/2024\nValor Total: R$ 1.500,00"
+        text = "Fornecedor: Empresa XYZ\nCNPJ: 12.345.678/0001-95\nData: 15/03/2024\nValor Total: R$ 1.500,00"
         classification = "Nota Fiscal"
         requirements = "requirements text"
 
         # Mock config
         config = MagicMock()
 
-        result = await self.processor.process(text, classification, requirements, config)
+        result, fallback_used = await self.processor.process(text, classification, requirements, config)
 
         # Deve retornar resultado do adapter (não do LLM)
         assert result is not None
         assert isinstance(result, dict)
+        assert not fallback_used
         assert "fornecedor" in result
         assert result["fornecedor"] == "Fornecedor: Empresa XYZ"
 
@@ -140,18 +150,20 @@ class TestDocumentProcessor:
 
         config = MagicMock()
 
-        result = await self.processor.process(text, classification, requirements, config)
+        result, fallback_used = await self.processor.process(text, classification, requirements, config)
 
         # Deve chamar o LLM
         self.mock_chain.ainvoke.assert_called_once()
+        assert fallback_used
         assert result == {"fornecedor": "LLM Extracted"}
 
     @pytest.mark.asyncio
     async def test_process_invalid_classification(self):
         """Testa process com classificação inválida"""
-        result = await self.processor.process("text", "Invalid Classification", "reqs", MagicMock())
+        result, fallback_used = await self.processor.process("text", "Invalid Classification", "reqs", MagicMock())
 
         assert result is None
+        assert not fallback_used
 
 
 class TestGraphNodes:
@@ -176,7 +188,7 @@ class TestGraphNodes:
     async def test_extraction_node_classified(self):
         """Testa nó de extração com documento classificado"""
         mock_processor = MagicMock()
-        mock_processor.process = AsyncMock(return_value={"extracted": "data"})
+        mock_processor.process = AsyncMock(return_value=({"extracted": "data"}, False))
 
         with patch('main.DocumentProcessor', return_value=mock_processor), \
              patch('main.save.save_classification_json') as mock_save:
@@ -191,6 +203,30 @@ class TestGraphNodes:
 
             assert result["resposta"] == {"extracted": "data"}
             mock_save.assert_called_once_with({"extracted": "data"}, "Nota Fiscal")
+
+    @pytest.mark.asyncio
+    async def test_extraction_node_updates_metrics(self):
+        """Testa que métricas de fallback e total são atualizadas"""
+        mock_processor = MagicMock()
+        mock_processor.process = AsyncMock(return_value=({"extracted": "data"}, True))
+
+        with patch('main.DocumentProcessor', return_value=mock_processor), \
+             patch('main.save.save_classification_json') as mock_save, \
+             patch.dict('main.metrics', {"fallback": 0, "total": 0, "fallback_rate": 0.0}):
+
+            state = {
+                "file": "test content",
+                "classification": {"classification": "Nota Fiscal"}
+            }
+            config = MagicMock()
+
+            result = await extraction_node(state, config)
+
+            assert result["resposta"] == {"extracted": "data"}
+            assert mock_save.called
+            assert main.metrics["total"] == 1
+            assert main.metrics["fallback"] == 1
+            assert main.metrics["fallback_rate"] == 0.0
 
     @pytest.mark.asyncio
     async def test_extraction_node_unclassified(self):
@@ -234,7 +270,7 @@ class TestIntegration:
             f.write("mock pdf")
 
         # Mock OCR
-        with patch('main.extract_text_ocr', return_value="Fornecedor: Empresa Teste\nCNPJ: 12.345.678/0001-90"):
+        with patch('main.extract_text_ocr', return_value="Fornecedor: Empresa Teste\nCNPJ: 12.345.678/0001-95"):
 
             # Mock LLM responses
             mock_classification = {"classification": "Nota Fiscal"}
@@ -268,6 +304,41 @@ class TestIntegration:
 
             # Pipeline deve funcionar mesmo com documentos vazios
             await app.ainvoke({"file": "", "requirements": "test"})
+
+    @pytest.mark.asyncio
+    async def test_main_warns_on_high_fallback_rate(self):
+        """Testa que warning é emitido ao final quando taxa de fallback é alta"""
+        # Cria PDF mock
+        pdf_file = os.path.join("data", "raw", "test.pdf")
+        with open(pdf_file, 'w') as f:
+            f.write("mock pdf")
+
+        # Mock OCR
+        with patch('main.extract_text_ocr', return_value="Fornecedor: Empresa Teste\nCNPJ: 12.345.678/0001-95"):
+
+            # Mock LLM responses - sempre fallback
+            mock_classification = {"classification": "Nota Fiscal"}
+
+            with patch('main.router') as mock_router, \
+                 patch('main.extract_chain') as mock_extract, \
+                 patch('main.logging.warning') as mock_warning:
+
+                mock_router.ainvoke = AsyncMock(return_value=mock_classification)
+                mock_extract.ainvoke = AsyncMock(return_value={"fornecedor": "Empresa Teste"})
+
+                # Resetar métricas
+                main.metrics["fallback"] = 0
+                main.metrics["total"] = 0
+                main.metrics["fallback_rate"] = 0.0
+
+                # Chamar a função main() diretamente para testar o cálculo da taxa
+                await main.main()
+
+                # Verificar se o warning foi chamado
+                mock_warning.assert_called_with(
+                    "Taxa de fallback alta: %.2f. A acurácia está baixa e o modelo precisa ser revisto.",
+                    1.0
+                )
 
 
 class TestOCRFunction:

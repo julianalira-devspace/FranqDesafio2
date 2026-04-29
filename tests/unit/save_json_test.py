@@ -6,10 +6,9 @@ import shutil
 import sys
 
 # Adiciona o diretório raiz ao path para importar módulos
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', '..'))
 
-from save_json import save_classification_json
-
+from src.save_json import save_classification_json
 
 class TestSaveClassificationJson:
     """Testes unitários para a função save_classification_json"""
@@ -62,6 +61,13 @@ class TestSaveClassificationJson:
         expected_file = os.path.join("data", "converted", "contrato_de_prestação_de_serviços.json")
         assert os.path.exists(expected_file)
 
+    def test_save_invalid_json_string_raises_error(self):
+        """Testa tratamento quando a string JSON é inválida"""
+        invalid_data = '{"fornecedor": "Empresa ABC", valor: "R$ 200,00"}'
+
+        with pytest.raises(json.JSONDecodeError):
+            save_classification_json(invalid_data, "Contrato de Prestação de Serviços")
+
     def test_append_to_existing_classification(self):
         """Testa adicionar registros a uma classificação existente"""
         # Primeiro registro
@@ -84,7 +90,7 @@ class TestSaveClassificationJson:
     def test_special_characters_in_classification(self):
         """Testa classificações com caracteres especiais"""
         test_data = {"campo": "valor"}
-        result = save_classification_json(test_data, "Relatório de Manutenção")
+        save_classification_json(test_data, "Relatório de Manutenção")
 
         expected_file = os.path.join("data", "converted", "relatório_de_manutenção.json")
         assert os.path.exists(expected_file)
