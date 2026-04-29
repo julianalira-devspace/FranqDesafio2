@@ -1,0 +1,953 @@
+{
+  "Relatório de Manutenção": [
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10/07/2023",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling.",
+        "peças_materiais": [
+          "Ventilador Dell R740 Original x2",
+          "Pasta térmica Arctic MX-4 x1"
+        ]
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10-05-2024",
+        "tecnico_responsavel": "Camila Andrade Pinto - 256789",
+        "equipamento": "Gerador de Emergência | Modelo: Cummins C150DS5 | Local: Casa de Força",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "pecas_materiais": [
+          "Bateria estacionária 12V 150Ah x2",
+          "Carregador automático 24V 20A x1"
+        ]
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "18.11.2023",
+        "Técnico_Responsável": "Ricardo Barbosa Lima - Mecânica Automotiva (Mat. 198234)",
+        "Equipamento": {
+          "Tipo": "Empilhadeira",
+          "Modelo": "Toyota 8FG25",
+          "Patrimônio": "VEI-2019-0078",
+          "Local": "Pátio de Expedição"
+        },
+        "Descrição_do_Problema": "Bicos injetores com vazamento e filtro de combustível obstruído, além de velas de ignição desgastadas",
+        "Solução_Aplicada": "Substituição do jogo completo de bicos injetores (4 unidades) e filtro de combustível. Troca das velas de ignição e cabos de vela. Limpeza do corpo de borboleta e regulagem da marcha lenta. Teste de emissões realizado e aprovado dentro dos parâmetros."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "15 de março de 2023",
+        "tecnico_responsavel": "Carlos Eduardo Silva (234521)",
+        "equipamento": "Torno CNC - Romi GL 240",
+        "descricao_problema": "Equipamento apresentando vibração excessiva durante operação em alta rotação. Operador relatou ruído anormal proveniente do cabeçote principal. Peças usinadas apresentando acabamento fora do padrão de qualidade.",
+        "solucao_aplicada": "Realizada substituição completa dos rolamentos do eixo principal (2 unidades SKF 6308). Efetuado realinhamento do cabeçote utilizando relógio comparador. Lubrificação geral do sistema e teste de funcionamento por 2 horas em diferentes rotações.",
+        "situacao": "Concluído"
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "1409723",
+        "tecnico_responsavel": "Marcos Vinícius Alme - 312456",
+        "equipamento": "Elevador de Passageiros",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares.",
+        "peças_materiais": [
+          {
+            "descricao": "Encoder incremental 1024 pulsos",
+            "quantidade": 1
+          },
+          {
+            "descricao": "Chicote de cabos blindados 10m",
+            "quantidade": 1
+          }
+        ]
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "15 de junho de 2024",
+        "tecnico_responsavel": "Renato Azevedo Costa - 301234",
+        "equipamento": "Caldeira a Vapor | Modelo: ATA CVG-2000 | Local: Casa de Caldeiras",
+        "descricao_problema": "Vazamento de vapor detectado na região do espelho superior da caldeira durante inspeção NR-13. Pressão de trabalho limitada a 60% da nominal por segurança. Produção operando com restrição de vapor.",
+        "solucao_aplicada": "Reparo identificado requer parada programada de 5 dias e aprovação da gerência industrial para execução. Necessário contratação de empresa especializada em soldagem de caldeiras com profissionais certificados. Laudo técnico elaborado e encaminhado para aprovação. Custo estimado do reparo: R$ 28.000,00."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "08-11-2024",
+        "tecnico_responsavel": "Vanessa Cristina Borges (267123)",
+        "equipamento": "Transmissor de Press - Yokogawa EJAS30A",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20maA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional.",
+        "situacao": "Aguardando aprovação"
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "14.09.2023",
+        "Técnico_Responsável": "Marcos Vinícius Almeida - Elevadores e Equipamentos de Transporte (Mat. 312456)",
+        "Equipamento": {
+          "Tipo": "Elevador de Passageiros",
+          "Modelo": "Atlas Schindler 3300",
+          "Patrimônio": "ELV-2017-0004",
+          "Local": "Torre Administrativa - Hall Principal"
+        },
+        "Descrição_do_Problema": "Encoder incremental do motor de tração com leitura intermitente e cabos de comunicação com isolamento danificado",
+        "Solução_Aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "28.08.2023",
+        "Técnico_Responsável": "José Antônio Pereira - Elétrica Industrial (Mat. 156234)",
+        "Equipamento": {
+          "Tipo": "Quadro de Distribuição",
+          "Modelo": "QDG-Principal 800A",
+          "Patrimônio": "ELE-2015-0023",
+          "Local": "Subestação Principal"
+        },
+        "Descrição_do_Problema": "Conexões dos barramentos principais com torque inadequado causando mau contato e aquecimento por efeito Joule",
+        "Solução_Aplicada": "Desenergização completa do quadro com procedimento de lockout/tagout. Reaperto de todas as conexões dos barramentos com torquímetro calibrado conforme especificação do fabricante. Substituição de dois terminais de compressão danificados e aplicação de pasta condutiva nas conexões críticas. Nova análise termográfica realizada após 48 horas de operação."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14 de setembro de 2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2023-07-10",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor | Modelo: Dell PowerEdge R740 | Local: Data Center - Rack 07",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling.",
+        "pecas_materiais": [
+          "Ventilador Dell R740 Original x2",
+          "Pasta térmica Arctic MX-4 x1"
+        ]
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "05.10.2023",
+        "Técnico_Responsável": "Ana Paula Rodrigues - Hidráulica e Pneumática (Mat. 267891)",
+        "Equipamento": {
+          "Tipo": "Compressor de Ar",
+          "Modelo": "Atlas Copco GA37",
+          "Patrimônio": "PNE-2016-0012",
+          "Local": "Casa de Compressores"
+        },
+        "Descrição_do_Problema": "Radiador de óleo obstruído por sujeira externa e elemento separador de óleo saturado",
+        "Solução_Aplicada": "Desmontagem e limpeza química do radiador de óleo com produto desengraxante industrial. Substituição do elemento separador de óleo e filtro de ar de admissão. Troca completa do óleo lubrificante (15 litros) por óleo sintético especificado. Ajuste dos parâmetros de operação no controlador Elektronikon."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14/09/2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2024-11-08",
+        "tecnico_responsavel": "Vanessa Cristina Bor - 267123",
+        "equipamento": "Transmissor de Pressão",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20mA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "22-05-2023",
+        "Técnico_Responsável": "Roberto Mendes Oliveira - Refrigeração e Climatização (Mat. 187432)",
+        "Equipamento": {
+          "Tipo": "Chiller",
+          "Modelo": "Carrier 30XA-0802",
+          "Patrimônio": "CLI-2018-0089",
+          "Local": "Casa de Máquinas - Subsolo"
+        },
+        "Descrição_do_Problema": "Vazamento de gás refrigerante R-410A no circuito primário e filtro secador obstruído",
+        "Solução_Aplicada": "Localizado vazamento na conexão da válvula de expansão através de teste com nitrogênio e detector eletrônico. Realizado reparo com solda prata e substituição do filtro secador. Efetuada carga completa de gás R-410A (8kg) e teste de estanqueidade por 24 horas."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "10.05.2024",
+        "tecnico_responsavel": "Camila Andrade Pinto",
+        "equipamento": "Gerador de Emergênci - Cummins C150D5",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "situacao": "Concluído"
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10/07/2023",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10-05-2024",
+        "tecnico_responsavel": "Camila Andrade Pinto - 256789",
+        "equipamento": "Gerador de Emergência | Modelo: Cummins C150DS5 | Local: Casa de Força",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "pecas_materiais": [
+          "Bateria estacionária 12V 150Ah x2",
+          "Carregador automático 24V 20A x1"
+        ]
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "18.11.2023",
+        "Técnico_Responsável": "Ricardo Barbosa Lima - Mecânica Automotiva (Mat. 198234)",
+        "Equipamento": {
+          "Tipo": "Empilhadeira",
+          "Modelo": "Toyota 8FG25",
+          "Patrimônio": "VEI-2019-0078",
+          "Local": "Pátio de Expedição"
+        },
+        "Descrição_do_Problema": "Bicos injetores com vazamento e filtro de combustível obstruído, além de velas de ignição desgastadas",
+        "Solução_Aplicada": "Substituição do jogo completo de bicos injetores (4 unidades) e filtro de combustível. Troca das velas de ignição e cabos de vela. Limpeza do corpo de borboleta e regulagem da marcha lenta. Teste de emissões realizado e aprovado dentro dos parâmetros."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10/07/2023",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling.",
+        "pecas_materiais": [
+          "Ventilador Dell R740 Original x2",
+          "Pasta térmica Arctic MX-4 x1"
+        ]
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10-05-2024",
+        "tecnico_responsavel": "Camila Andrade Pinto - 256789",
+        "equipamento": "Gerador de Emergência | Modelo: Cummins C150DS5 | Local: Casa de Força",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "pecas_materiais": [
+          "Bateria estacionária 12V 150Ah x2",
+          "Carregador automático 24V 20A x1"
+        ]
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "15 de março de 2023",
+        "técnico_responsável": "Carlos Eduardo Silva (234521)",
+        "equipamento": "Torno CNC - Romi GL 240",
+        "descrição_do_problema": "Equipamento apresentando vibração excessiva durante operação em alta rotação. Operador relatou ruído anormal proveniente do cabeçote principal. Peças usinadas apresentando acabamento fora do padrão de qualidade.",
+        "solução_aplicada": "Realizada substituição completa dos rolamentos do eixo principal (2 unidades SKF 6308). Efetuado realinhamento do cabeçote utilizando relógio comparador. Lubrificação geral do sistema e teste de funcionamento por 2 horas em diferentes rotações.",
+        "situação": "Concluído"
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "1409723",
+        "tecnico_responsavel": "Marcos Vinícius Alme - 312456",
+        "equipamento": "Elevador de Passageiros",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares.",
+        "pecas_materiais": [
+          {
+            "descricao": "Encoder incremental 1024 pulsos",
+            "quantidade": 1
+          },
+          {
+            "descricao": "Chicote de cabos blindados 10m",
+            "quantidade": 1
+          }
+        ]
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "15 de junho de 2024",
+        "tecnico_responsavel": "Renato Azevedo Costa - 301234",
+        "equipamento": "Caldeira a Vapor",
+        "descricao_problema": "Vazamento de vapor detectado na região do espelho superior da caldeira durante inspeção NR-13. Pressão de trabalho limitada a 60% da nominal por segurança. Produção operando com restrição de vapor.",
+        "solucao_aplicada": "Reparo identificado requer parada programada de 5 dias e aprovação da gerência industrial para execução. Necessário contratação de empresa especializada em soldagem de caldeiras com profissionais certificados. Laudo técnico elaborado e encaminhado para aprovação. Custo estimado do reparo: R$ 28.000,00."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "18.11.2023",
+        "Técnico_Responsável": "Ricardo Barbosa Lima - Mecânica Automotiva (Mat. 198234)",
+        "Equipamento": {
+          "Tipo": "Empilhadeira",
+          "Modelo": "Toyota 8FG25",
+          "Patrimônio": "VEI-2019-0078",
+          "Local": "Pátio de Expedição"
+        },
+        "Descrição_do_Problema": "Bicos injetores com vazamento e filtro de combustível obstruído, além de velas de ignição desgastadas",
+        "Solução_Aplicada": "Substituição do jogo completo de bicos injetores (4 unidades) e filtro de combustível. Troca das velas de ignição e cabos de vela. Limpeza do corpo de borboleta e regulagem da marcha lenta. Teste de emissões realizado e aprovado dentro dos parâmetros."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "08-11-2024",
+        "tecnico_responsavel": "Vanessa Cristina Borges (267123)",
+        "equipamento": "Transmissor de Press - Yokogawa EJAS30A",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20maA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional.",
+        "situacao": "Aguardando aprovação"
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "14.09.2023",
+        "Técnico_Responsável": "Marcos Vinícius Almeida - Elevadores e Equipamentos de Transporte (Mat. 312456)",
+        "Equipamento": {
+          "Tipo": "Elevador de Passageiros",
+          "Modelo": "Atlas Schindler 3300",
+          "Patrimônio": "ELV-2017-0004",
+          "Local": "Torre Administrativa - Hall Principal"
+        },
+        "Descrição_do_Problema": "Encoder incremental do motor de tração com leitura intermitente e cabos de comunicação com isolamento danificado",
+        "Solução_Aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10/07/2023",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling.",
+        "peças_materiais": [
+          "Ventilador Dell R740 Original x2",
+          "Pasta térmica Arctic MX-4 x1"
+        ]
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "15 de março de 2023",
+        "técnico_responsável": "Carlos Eduardo Silva (234521)",
+        "equipamento": "Torno CNC - Romi GL 240",
+        "descrição_do_problema": "Equipamento apresentando vibração excessiva durante operação em alta rotação. Operador relatou ruído anormal proveniente do cabeçote principal. Peças usinadas apresentando acabamento fora do padrão de qualidade.",
+        "solução_aplicada": "Realizada substituição completa dos rolamentos do eixo principal (2 unidades SKF 6308). Efetuado realinhamento do cabeçote utilizando relógio comparador. Lubrificação geral do sistema e teste de funcionamento por 2 horas em diferentes rotações.",
+        "situação": "Concluído"
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "1409723",
+        "tecnico_responsavel": "Marcos Vinícius Alme - 312456",
+        "equipamento": "Elevador de Passageiros",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares.",
+        "pecas_materiais": [
+          {
+            "descricao": "Encoder incremental 1024 pulsos",
+            "quantidade": 1
+          },
+          {
+            "descricao": "Chicote de cabos blindados 10m",
+            "quantidade": 1
+          }
+        ]
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "28.08.2023",
+        "Técnico_Responsável": "José Antônio Pereira - Elétrica Industrial (Mat. 156234)",
+        "Equipamento": {
+          "Tipo": "Quadro de Distribuição",
+          "Modelo": "QDG-Principal 800A",
+          "Patrimônio": "ELE-2015-0023",
+          "Local": "Subestação Principal"
+        },
+        "Descrição_do_Problema": "Conexões dos barramentos principais com torque inadequado causando mau contato e aquecimento por efeito Joule",
+        "Solução_Aplicada": "Desenergização completa do quadro com procedimento de lockout/tagout. Reaperto de todas as conexões dos barramentos com torquímetro calibrado conforme especificação do fabricante. Substituição de dois terminais de compressão danificados e aplicação de pasta condutiva nas conexões críticas. Nova análise termográfica realizada após 48 horas de operação."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14 de setembro de 2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10-05-2024",
+        "tecnico_responsavel": "Camila Andrade Pinto - 256789",
+        "equipamento": "Gerador de Emergência | Modelo: Cummins C150DS5 | Local: Casa de Força",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "pecas_materiais": [
+          "Bateria estacionária 12V 150Ah x2",
+          "Carregador automático 24V 20A x1"
+        ]
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2023-07-10",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor | Modelo: Dell PowerEdge R740 | Local: Data Center - Rack 07",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "15 de junho de 2024",
+        "tecnico_responsavel": "Renato Azevedo Costa - 301234",
+        "equipamento": "Caldeira a Vapor | Modelo: ATA CVG-2000 | Local: Casa de Caldeiras",
+        "descricao_problema": "Vazamento de vapor detectado na região do espelho superior da caldeira durante inspeção NR-13. Pressão de trabalho limitada a 60% da nominal por segurança. Produção operando com restrição de vapor.",
+        "solucao_aplicada": "Reparo identificado requer parada programada de 5 dias e aprovação da gerência industrial para execução. Necessário contratação de empresa especializada em soldagem de caldeiras com profissionais certificados. Laudo técnico elaborado e encaminhado para aprovação. Custo estimado do reparo: R$ 28.000,00."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10/07/2023",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "05.10.2023",
+        "Técnico_Responsável": "Ana Paula Rodrigues - Hidráulica e Pneumática (Mat. 267891)",
+        "Equipamento": {
+          "Tipo": "Compressor de Ar",
+          "Modelo": "Atlas Copco GA37",
+          "Patrimônio": "PNE-2016-0012",
+          "Local": "Casa de Compressores"
+        },
+        "Descrição_do_Problema": "Radiador de óleo obstruído por sujeira externa e elemento separador de óleo saturado",
+        "Solução_Aplicada": "Desmontagem e limpeza química do radiador de óleo com produto desengraxante industrial. Substituição do elemento separador de óleo e filtro de ar de admissão. Troca completa do óleo lubrificante (15 litros) por óleo sintético especificado. Ajuste dos parâmetros de operação no controlador Elektronikon."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "08-11-2024",
+        "tecnico_responsavel": "Vanessa Cristina Borges (267123)",
+        "equipamento": "Transmissor de Press - Yokogawa EJAS30A",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20maA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional.",
+        "situacao": "Aguardando aprovação"
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "18.11.2023",
+        "Técnico_Responsável": "Ricardo Barbosa Lima - Mecânica Automotiva (Mat. 198234)",
+        "Equipamento": {
+          "Tipo": "Empilhadeira",
+          "Modelo": "Toyota 8FG25",
+          "Patrimônio": "VEI-2019-0078",
+          "Local": "Pátio de Expedição"
+        },
+        "Descrição_do_Problema": "Bicos injetores com vazamento e filtro de combustível obstruído, além de velas de ignição desgastadas",
+        "Solução_Aplicada": "Substituição do jogo completo de bicos injetores (4 unidades) e filtro de combustível. Troca das velas de ignição e cabos de vela. Limpeza do corpo de borboleta e regulagem da marcha lenta. Teste de emissões realizado e aprovado dentro dos parâmetros."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14/09/2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "10-05-2024",
+        "tecnico_responsavel": "Camila Andrade Pinto - 256789",
+        "equipamento": "Gerador de Emergência | Modelo: Cummins C150DS5 | Local: Casa de Força",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "pecas_materiais": [
+          "Bateria estacionária 12V 150Ah x2",
+          "Carregador automático 24V 20A x1"
+        ]
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "14.09.2023",
+        "Técnico_Responsável": "Marcos Vinícius Almeida - Elevadores e Equipamentos de Transporte (Mat. 312456)",
+        "Equipamento": {
+          "Tipo": "Elevador de Passageiros",
+          "Modelo": "Atlas Schindler 3300",
+          "Patrimônio": "ELV-2017-0004",
+          "Local": "Torre Administrativa - Hall Principal"
+        },
+        "Descrição_do_Problema": "Encoder incremental do motor de tração com leitura intermitente e cabos de comunicação com isolamento danificado",
+        "Solução_Aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "28.08.2023",
+        "Técnico_Responsável": "José Antônio Pereira - Elétrica Industrial (Mat. 156234)",
+        "Equipamento": {
+          "Tipo": "Quadro de Distribuição",
+          "Modelo": "QDG-Principal 800A",
+          "Patrimônio": "ELE-2015-0023",
+          "Local": "Subestação Principal"
+        },
+        "Descrição_do_Problema": "Conexões dos barramentos principais com torque inadequado causando mau contato e aquecimento por efeito Joule",
+        "Solução_Aplicada": "Desenergização completa do quadro com procedimento de lockout/tagout. Reaperto de todas as conexões dos barramentos com torquímetro calibrado conforme especificação do fabricante. Substituição de dois terminais de compressão danificados e aplicação de pasta condutiva nas conexões críticas. Nova análise termográfica realizada após 48 horas de operação."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "15 de março de 2023",
+        "técnico_responsável": "Carlos Eduardo Silva (234521)",
+        "equipamento": "Torno CNC - Romi GL 240",
+        "descrição_do_problema": "Equipamento apresentando vibração excessiva durante operação em alta rotação. Operador relatou ruído anormal proveniente do cabeçote principal. Peças usinadas apresentando acabamento fora do padrão de qualidade.",
+        "solução_aplicada": "Realizada substituição completa dos rolamentos do eixo principal (2 unidades SKF 6308). Efetuado realinhamento do cabeçote utilizando relógio comparador. Lubrificação geral do sistema e teste de funcionamento por 2 horas em diferentes rotações.",
+        "situação": "Concluído"
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14 de setembro de 2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "18.11.2023",
+        "Técnico_Responsável": "Ricardo Barbosa Lima - Mecânica Automotiva (Mat. 198234)",
+        "Equipamento": {
+          "Tipo": "Empilhadeira",
+          "Modelo": "Toyota 8FG25",
+          "Patrimônio": "VEI-2019-0078",
+          "Local": "Pátio de Expedição"
+        },
+        "Descrição_do_Problema": "Bicos injetores com vazamento e filtro de combustível obstruído, além de velas de ignição desgastadas",
+        "Solução_Aplicada": "Substituição do jogo completo de bicos injetores (4 unidades) e filtro de combustível. Troca das velas de ignição e cabos de vela. Limpeza do corpo de borboleta e regulagem da marcha lenta. Teste de emissões realizado e aprovado dentro dos parâmetros."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "1409723",
+        "tecnico_responsavel": "Marcos Vinícius Alme - 312456",
+        "equipamento": "Elevador de Passageiros",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares.",
+        "pecas_materiais": [
+          {
+            "descricao": "Encoder incremental 1024 pulsos",
+            "quantidade": 1
+          },
+          {
+            "descricao": "Chicote de cabos blindados 10m",
+            "quantidade": 1
+          }
+        ]
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2023-07-10",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor | Modelo: Dell PowerEdge R740 | Local: Data Center - Rack 07",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling.",
+        "pecas_materiais": [
+          "Ventilador Dell R740 Original x2",
+          "Pasta térmica Arctic MX-4 x1"
+        ]
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "15 de junho de 2024",
+        "tecnico_responsavel": "Renato Azevedo Costa - 301234",
+        "equipamento": "Caldeira a Vapor | Modelo: ATA CVG-2000 | Local: Casa de Caldeiras",
+        "descricao_problema": "Vazamento de vapor detectado na região do espelho superior da caldeira durante inspeção NR-13. Pressão de trabalho limitada a 60% da nominal por segurança. Produção operando com restrição de vapor.",
+        "solucao_aplicada": "Reparo identificado requer parada programada de 5 dias e aprovação da gerência industrial para execução. Necessário contratação de empresa especializada em soldagem de caldeiras com profissionais certificados. Laudo técnico elaborado e encaminhado para aprovação. Custo estimado do reparo: R$ 28.000,00."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "05.10.2023",
+        "Técnico_Responsável": "Ana Paula Rodrigues - Hidráulica e Pneumática (Mat. 267891)",
+        "Equipamento": {
+          "Tipo": "Compressor de Ar",
+          "Modelo": "Atlas Copco GA37",
+          "Patrimônio": "PNE-2016-0012",
+          "Local": "Casa de Compressores"
+        },
+        "Descrição_do_Problema": "Radiador de óleo obstruído por sujeira externa e elemento separador de óleo saturado",
+        "Solução_Aplicada": "Desmontagem e limpeza química do radiador de óleo com produto desengraxante industrial. Substituição do elemento separador de óleo e filtro de ar de admissão. Troca completa do óleo lubrificante (15 litros) por óleo sintético especificado. Ajuste dos parâmetros de operação no controlador Elektronikon."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "15 de março de 2023",
+        "tecnico_responsavel": "Carlos Eduardo Silva (234521)",
+        "equipamento": "Torno CNC - Romi GL 240",
+        "descricao_problema": "Equipamento apresentando vibração excessiva durante operação em alta rotação. Operador relatou ruído anormal proveniente do cabeçote principal. Peças usinadas apresentando acabamento fora do padrão de qualidade.",
+        "solucao_aplicada": "Realizada substituição completa dos rolamentos do eixo principal (2 unidades SKF 6308). Efetuado realinhamento do cabeçote utilizando relógio comparador. Lubrificação geral do sistema e teste de funcionamento por 2 horas em diferentes rotações.",
+        "situacao": "Concluído"
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2024-11-08",
+        "tecnico_responsavel": "Vanessa Cristina Bor - 267123",
+        "equipamento": "Transmissor de Pressão",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20mA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14/09/2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares.",
+        "situacao": "Concluído"
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "08-11-2024",
+        "tecnico_responsavel": "Vanessa Cristina Borges (267123)",
+        "equipamento": "Transmissor de Press - Yokogawa EJAS30A",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20maA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional.",
+        "situacao": "Aguardando aprovação"
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "22-05-2023",
+        "Técnico_Responsável": "Roberto Mendes Oliveira - Refrigeração e Climatização (Mat. 187432)",
+        "Equipamento": {
+          "Tipo": "Chiller",
+          "Modelo": "Carrier 30XA-0802",
+          "Patrimônio": "CLI-2018-0089",
+          "Local": "Casa de Máquinas - Subsolo"
+        },
+        "Descrição_do_Problema": "Vazamento de gás refrigerante R-410A no circuito primário e filtro secador obstruído",
+        "Solução_Aplicada": "Localizado vazamento na conexão da válvula de expansão através de teste com nitrogênio e detector eletrônico. Realizado reparo com solda prata e substituição do filtro secador. Efetuada carga completa de gás R-410A (8kg) e teste de estanqueidade por 24 horas."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "1409723",
+        "tecnico_responsavel": "Marcos Vinícius Alme - 312456",
+        "equipamento": "Elevador de Passageiros",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "14.09.2023",
+        "Técnico_Responsável": "Marcos Vinícius Almeida - Elevadores e Equipamentos de Transporte (Mat. 312456)",
+        "Equipamento": {
+          "Tipo": "Elevador de Passageiros",
+          "Modelo": "Atlas Schindler 3300",
+          "Patrimônio": "ELV-2017-0004",
+          "Local": "Torre Administrativa - Hall Principal"
+        },
+        "Descrição_do_Problema": "Encoder incremental do motor de tração com leitura intermitente e cabos de comunicação com isolamento danificado",
+        "Solução_Aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "15 de junho de 2024",
+        "tecnico_responsavel": "Renato Azevedo Costa - 301234",
+        "equipamento": "Caldeira a Vapor",
+        "descricao_problema": "Vazamento de vapor detectado na região do espelho superior da caldeira durante inspeção NR-13. Pressão de trabalho limitada a 60% da nominal por segurança. Produção operando com restrição de vapor.",
+        "solucao_aplicada": "Reparo identificado requer parada programada de 5 dias e aprovação da gerência industrial para execução. Necessário contratação de empresa especializada em soldagem de caldeiras com profissionais certificados. Laudo técnico elaborado e encaminhado para aprovação. Custo estimado do reparo: R$ 28.000,00."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "10.05.2024",
+        "tecnico_responsavel": "Camila Andrade Pinto",
+        "equipamento": "Gerador de Emergênci - Cummins C150D5",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "situacao": "Concluído"
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "08-11-2024",
+        "tecnico_responsavel": "Vanessa Cristina Borges (267123)",
+        "equipamento": "Transmissor de Press - Yokogawa EJAS30A",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20maA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional.",
+        "situacao": "Aguardando aprovação"
+      }
+    },
+    {
+      "Relatório Técnico": {
+        "Data": "28.08.2023",
+        "Técnico Responsável": "José Antônio Pereira - Elétrica Industrial (Mat. 156234)",
+        "Equipamento": {
+          "Tipo": "Quadro de Distribuição",
+          "Modelo": "QDG-Principal 800A",
+          "Patrimônio": "ELE-2015-0023",
+          "Local": "Subestação Principal"
+        },
+        "Descrição do Problema": "Conexões dos barramentos principais com torque inadequado causando mau contato e aquecimento por efeito Joule",
+        "Solução Aplicada": "Desenergização completa do quadro com procedimento de lockout/tagout. Reaperto de todas as conexões dos barramentos com torquímetro calibrado conforme especificação do fabricante. Substituição de dois terminais de compressão danificados e aplicação de pasta condutiva nas conexões críticas. Nova análise termográfica realizada após 48 horas de operação."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "14.09.2023",
+        "Técnico_Responsável": "Marcos Vinícius Almeida - Elevadores e Equipamentos de Transporte (Mat. 312456)",
+        "Equipamento": {
+          "Tipo": "Elevador de Passageiros",
+          "Modelo": "Atlas Schindler 3300",
+          "Patrimônio": "ELV-2017-0004",
+          "Local": "Torre Administrativa - Hall Principal"
+        },
+        "Descrição_do_Problema": "Encoder incremental do motor de tração com leitura intermitente e cabos de comunicação com isolamento danificado",
+        "Solução_Aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14 de setembro de 2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2024-11-08",
+        "tecnico_responsavel": "Vanessa Cristina Bor - 267123",
+        "equipamento": "Transmissor de Pressão",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20mA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2023-07-10",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor | Modelo: Dell PowerEdge R740 | Local: Data Center - Rack 07",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling.",
+        "pecas_materiais": [
+          "Ventilador Dell R740 Original x2",
+          "Pasta térmica Arctic MX-4 x1"
+        ]
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "22-05-2023",
+        "Técnico_Responsável": "Roberto Mendes Oliveira - Refrigeração e Climatização (Mat. 187432)",
+        "Equipamento": {
+          "Tipo": "Chiller",
+          "Modelo": "Carrier 30XA-0802",
+          "Patrimônio": "CLI-2018-0089",
+          "Local": "Casa de Máquinas - Subsolo"
+        },
+        "Descrição_do_Problema": "Vazamento de gás refrigerante R-410A no circuito primário e filtro secador obstruído",
+        "Solução_Aplicada": "Localizado vazamento na conexão da válvula de expansão através de teste com nitrogênio e detector eletrônico. Realizado reparo com solda prata e substituição do filtro secador. Efetuada carga completa de gás R-410A (8kg) e teste de estanqueidade por 24 horas."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "28.08.2023",
+        "Técnico_Responsável": "José Antônio Pereira - Elétrica Industrial (Mat. 156234)",
+        "Equipamento": {
+          "Tipo": "Quadro de Distribuição",
+          "Modelo": "QDG-Principal 800A",
+          "Patrimônio": "ELE-2015-0023",
+          "Local": "Subestação Principal"
+        },
+        "Descrição_do_Problema": "Conexões dos barramentos principais com torque inadequado causando mau contato e aquecimento por efeito Joule",
+        "Solução_Aplicada": "Desenergização completa do quadro com procedimento de lockout/tagout. Reaperto de todas as conexões dos barramentos com torquímetro calibrado conforme especificação do fabricante. Substituição de dois terminais de compressão danificados e aplicação de pasta condutiva nas conexões críticas. Nova análise termográfica realizada após 48 horas de operação."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "05.10.2023",
+        "Técnico_Responsável": "Ana Paula Rodrigues - Hidráulica e Pneumática (Mat. 267891)",
+        "Equipamento": {
+          "Tipo": "Compressor de Ar",
+          "Modelo": "Atlas Copco GA37",
+          "Patrimônio": "PNE-2016-0012",
+          "Local": "Casa de Compressores"
+        },
+        "Descrição_do_Problema": "Radiador de óleo obstruído por sujeira externa e elemento separador de óleo saturado",
+        "Solução_Aplicada": "Desmontagem e limpeza química do radiador de óleo com produto desengraxante industrial. Substituição do elemento separador de óleo e filtro de ar de admissão. Troca completa do óleo lubrificante (15 litros) por óleo sintético especificado. Ajuste dos parâmetros de operação no controlador Elektronikon."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14 de setembro de 2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "10.05.2024",
+        "tecnico_responsavel": "Camila Andrade Pinto",
+        "equipamento": "Gerador de Emergênci - Cummins C150D5",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "situacao": "Concluído"
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2023-07-10",
+        "tecnico_responsavel": "Fernanda Costa Santo - 298765",
+        "equipamento": "Servidor | Modelo: Dell PowerEdge R740 | Local: Data Center - Rack 07",
+        "descricao_problema": "Servidor apresentando lentidão extrema e timeouts frequentes nas aplicações. Alertas de temperatura crítica sendo disparados pelo sistema de monitoramento. Usuários reportando indisponibilidade do sistema ERP.",
+        "solucao_aplicada": "Realizada limpeza completa interna do servidor com ar comprimido e produtos antiestáticos. Substituídos os dois ventiladores defeituosos por unidades originais Dell. Aplicada pasta térmica nova nos processadores e verificado funcionamento do sistema de redundância de cooling.",
+        "pecas_materiais": [
+          "Ventilador Dell R740 Original x2",
+          "Pasta térmica Arctic MX-4 x1"
+        ]
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14/09/2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "05.10.2023",
+        "Técnico_Responsável": "Ana Paula Rodrigues - Hidráulica e Pneumática (Mat. 267891)",
+        "Equipamento": {
+          "Tipo": "Compressor de Ar",
+          "Modelo": "Atlas Copco GA37",
+          "Patrimônio": "PNE-2016-0012",
+          "Local": "Casa de Compressores"
+        },
+        "Descrição_do_Problema": "Radiador de óleo obstruído por sujeira externa e elemento separador de óleo saturado",
+        "Solução_Aplicada": "Desmontagem e limpeza química do radiador de óleo com produto desengraxante industrial. Substituição do elemento separador de óleo e filtro de ar de admissão. Troca completa do óleo lubrificante (15 litros) por óleo sintético especificado. Ajuste dos parâmetros de operação no controlador Elektronikon."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "14/09/2023",
+        "tecnico_responsavel": "Marcos Vinícius Almeida (312456)",
+        "equipamento": "Elevador de Passagei - Atlas Schindler 3300",
+        "descricao_problema": "Elevador parando entre andares com frequência e apresentando trancos durante aceleração e frenagem. Passageiros reclamando de desconforto e insegurança. Sistema indicando falha no encoder do motor.",
+        "solucao_aplicada": "Substituição do encoder incremental por unidade nova compatível com o sistema de controle. Troca completa do chicote de cabos entre encoder e inversor de frequência. Realizada calibração do sistema de controle de velocidade e testes de nivelamento em todos os andares."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2024-11-08",
+        "tecnico_responsavel": "Vanessa Cristina Bor - 267123",
+        "equipamento": "Transmissor de Pressão",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20mA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional."
+      }
+    },
+    {
+      "Relatório_Técnico": {
+        "Data": "22-05-2023",
+        "Técnico_Responsável": "Roberto Mendes Oliveira - Refrigeração e Climatização (Mat. 187432)",
+        "Equipamento": {
+          "Tipo": "Chiller",
+          "Modelo": "Carrier 30XA-0802",
+          "Patrimônio": "CLI-2018-0089",
+          "Local": "Casa de Máquinas - Subsolo"
+        },
+        "Descrição_do_Problema": "Vazamento de gás refrigerante R-410A no circuito primário e filtro secador obstruído",
+        "Solução_Aplicada": "Localizado vazamento na conexão da válvula de expansão através de teste com nitrogênio e detector eletrônico. Realizado reparo com solda prata e substituição do filtro secador. Efetuada carga completa de gás R-410A (8kg) e teste de estanqueidade por 24 horas."
+      }
+    },
+    {
+      "FICHA DE SERVIÇO": {
+        "data": "2024-11-08",
+        "tecnico_responsavel": "Vanessa Cristina Bor - 267123",
+        "equipamento": "Transmissor de Pressão",
+        "descricao_problema": "Transmissor apresentando leitura com erro de 8% em relação ao manômetro padrão. Sinal de saída 4-20mA instável com oscilações de +0.5maA. Instrumento não responde aos comandos do HART communicator.",
+        "solucao_aplicada": "Transmissor enviado para laboratório de calibração credenciado. Orçamento de reparo superior a 60% do valor de um equipamento novo. Recomendada a aquisição de novo transmissor. Aguardando aprovação da gerência para compra no valor de R$ 8.500,00. Instrumento provisório instalado para continuidade operacional."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "10.05.2024",
+        "tecnico_responsavel": "Camila Andrade Pinto",
+        "equipamento": "Gerador de Emergênci - Cummins C150D5",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "situacao": "Concluído"
+      }
+    },
+    {
+      "Relatório Técnico": {
+        "Data": "22-05-2023",
+        "Técnico Responsável": "Roberto Mendes Oliveira - Refrigeração e Climatização (Mat. 187432)",
+        "Equipamento": {
+          "Tipo": "Chiller",
+          "Modelo": "Carrier 30XA-0802",
+          "Patrimônio": "CLI-2018-0089",
+          "Local": "Casa de Máquinas - Subsolo"
+        },
+        "Descrição do Problema": "Vazamento de gás refrigerante R-410A no circuito primário e filtro secador obstruído",
+        "Solução Aplicada": "Localizado vazamento na conexão da válvula de expansão através de teste com nitrogênio e detector eletrônico. Realizado reparo com solda prata e substituição do filtro secador. Efetuada carga completa de gás R-410A (8kg) e teste de estanqueidade por 24 horas."
+      }
+    },
+    {
+      "ORDEM DE SERVIÇO": {
+        "data": "10.05.2024",
+        "tecnico_responsavel": "Camila Andrade Pinto",
+        "equipamento": "Gerador de Emergênci - Cummins C150D5",
+        "descricao_problema": "Gerador não partindo automaticamente durante teste semanal programado. Bateria de partida apresentando tensão abaixo do nominal. Último teste manual apresentou dificuldade de ignição.",
+        "solucao_aplicada": "Substituição do banco de baterias (2 unidades 12V 150Ah) e do carregador automático. Limpeza dos bornes e aplicação de vaselina protetora. Verificação do sistema de pré-aquecimento do bloco do motor. Realização de teste completo de transferência automática com carga real.",
+        "situacao": "Concluído"
+      }
+    }
+  ]
+}
